@@ -8,7 +8,7 @@ using UnityEngine.UI;
 
 namespace SoftwareGuys
 {
-    public class GameUI : MonoBehaviour
+    public partial class GameUI : MonoBehaviour
     {
         public static GameUI Instance;
         public EducationalTipDatabase tips;
@@ -71,9 +71,10 @@ namespace SoftwareGuys
             Clear();
             if(IsRacing){BuildHud();return;}
             var backdrop=Box(root,"FrontendBackdrop",Vector2.zero,Vector2.one);backdrop.gameObject.AddComponent<FrontendBackdropGraphic>();
-            CourseBuilder.Instance?.SetWardrobeView(page=="Vestidor");
+            CourseBuilder.Instance?.SetWardrobeView(page is "Vestidor" or "Emotes");
             var race=NetworkRaceManager.Instance;
-            if(race!=null && race.phase==RacePhase.Results){BuildResults();return;}
+            if(race!=null && race.phase is RacePhase.Results or RacePhase.RoundResults){BuildResults();return;}
+            if(page=="Emotes"){BuildEmotes();return;}
             if(page=="Vestidor"){BuildWardrobe();return;}
             if(page=="Configuración"){BuildSettings();return;}
             if(page=="Cómo jugar" || page=="Créditos"){BuildInfo();return;}
@@ -181,6 +182,7 @@ namespace SoftwareGuys
             status=FixedLabel(new Vector2(.045f,.015f),new Vector2(.34f,.07f),"",16,gold);
             FixedLabel(new Vector2(.43f,.12f),new Vector2(.96f,.18f),"DE NOVATO A SENIOR. ¡A POR TODAS!",22,Color.white);
             FixedLabel(new Vector2(.43f,.075f),new Vector2(.96f,.12f),"DOS CIRCUITOS  /  2–4 JUGADORES CON AMIGOS",15,new Color(.74f,.88f,1));
+            FixedAction(new Vector2(.72f,.025f),new Vector2(.96f,.077f),"EQUIPAR EMOTES",()=>Navigate("Emotes"),purple);
             CreatePreviews(false);
             for(int i=0;i<4;i++)
             {
@@ -199,7 +201,7 @@ namespace SoftwareGuys
         void BuildConnection()
         {
             bool host=page=="Crear partida";
-            PageHeader("JUEGA CON TUS COMPAÑEROS",host?"CREA TU SALA":"ÚNETE A LA CARRERA",host?"Tú eliges el mapa. Todos compiten con las mismas reglas.":"Pide a quien creó la sala el código de su equipo y su número de sala.");
+            PageHeader("JUEGA CON TUS COMPAÑEROS",host?"CREA TU SALA":"ÚNETE A LA CARRERA",host?"Día y noche: dos carreras, un solo campeón.":"Pide a quien creó la sala el código de su equipo y su número de sala.");
             content=Panel(host?"CREAR PARTIDA":"UNIRSE A PARTIDA",new Vector2(.045f,.12f),new Vector2(.355f,.9f));
             Label(content,"TU NOMBRE",15,new Color(.65f,.81f,1));
             nameInput=Field(content,"Tu nombre",PlayerPrefs.GetString("playerName","Jugador"),16);
@@ -266,17 +268,14 @@ namespace SoftwareGuys
             var race=NetworkRaceManager.Instance;
             FixedLabel(new Vector2(.42f,.84f),new Vector2(.97f,.96f),"SALA DE ESPERA",42,Color.white);
             content=Panel("PREPARA TU CARRERA",new Vector2(.045f,.05f),new Vector2(.35f,.95f));
-            roster=Label(content,"",17);roster.GetComponent<LayoutElement>().preferredHeight=210;
-            Action(content,"CAMBIAR SOFTWARITO",()=>Navigate("Vestidor"));
+            roster=Label(content,"",17);roster.GetComponent<LayoutElement>().preferredHeight=160;
+            Action(content,"SOFTWARITO",()=>Navigate("Vestidor"));
+            Action(content,"EQUIPAR EMOTES",()=>Navigate("Emotes"));
             Action(content,"¡ESTOY LISTO! / ESPERAR",()=>{PlayerNetworkController.Local?.CmdReady();GameAudio.Instance?.Effect(18);},cyan);
             start=Action(content,"INICIAR PARTIDA (ENTER)",()=>PlayerNetworkController.Local?.CmdStart(),gold);
             Action(content,"ABANDONAR SALA",()=>SoftwareGuysNetworkManager.Instance.Leave());
-            var map=Panel(NetworkServer.active?"TÚ ELIGES EL MAPA":"ESPERA EL MAPA DE TU AMIGO",new Vector2(.58f,.035f),new Vector2(.965f,.34f));
-            if(NetworkServer.active)
-            {
-                Action(map,"ISLA AVENTURA",()=>{PlayerNetworkController.Local?.CmdSelectLevel(0);});
-                Action(map,"FIESTA LUNAR",()=>{PlayerNetworkController.Local?.CmdSelectLevel(1);});
-            }
+            var map=Panel("CAMPEONATO DE DOS RONDAS",new Vector2(.58f,.035f),new Vector2(.965f,.34f));
+            Label(map,"1. Isla Aventura\n2. Fábrica Lunar\n\nMenos tiempo = más puntos.\n¡Se suman las dos carreras!",21);
             var mapLabel=FixedLabel(new Vector2(.43f,.74f),new Vector2(.97f,.83f),"",23);
             mapLabel.gameObject.AddComponent<LobbyMapLabel>();
             FixedLabel(new Vector2(.43f,.665f),new Vector2(.97f,.73f),$"NÚMERO DE SALA: {SoftwareGuysNetworkManager.Instance.GetComponent<kcp2k.KcpTransport>().Port}\nCompetitivo: 2–4 jugadores · Práctica: 1 jugador",17);
@@ -295,21 +294,7 @@ namespace SoftwareGuys
             Action(overlay,"CONFIGURACIÓN",()=>{Clear();BuildSettings();});
             Action(overlay,"SALIR AL MENÚ",()=>{modal=false;SoftwareGuysNetworkManager.Instance.Leave();});
         }
-        void BuildResults()
-        {
-            var race=NetworkRaceManager.Instance;
-            if(PlayerNetworkController.Local!=null && PlayerNetworkController.Local.place!=1)GameAudio.Instance?.Effect(11);
-            FixedLabel(new Vector2(.1f,.8f),new Vector2(.9f,.97f),"¡LO LOGRASTE!",46,gold);
-            content=Panel(race.winner.Length>0?"GANADOR: "+race.winner:"RESULTADOS",new Vector2(.5f,.05f),new Vector2(.97f,.79f));
-            foreach(var p in race.Players.OrderBy(p=>p.place==0?99:p.place))
-            {
-                var row=Label(content,$"{(p.place>0?p.place.ToString():"—")}  {p.displayName} · {GameRules.CharacterNames[p.character]}\n{(p.place>0?GameRules.FormatTime(p.finishTime):"No terminó")} · {p.falls} caídas · {GameRules.Rank(p.checkpoint)}\n{GameRules.OutfitNames[p.outfit]} · {GameRules.AccessoryNames[p.accessory]}",20);
-                row.GetComponent<LayoutElement>().preferredHeight=65;
-            }
-            if(NetworkServer.active)Action(content,"VOLVER A LA SALA",()=>PlayerNetworkController.Local?.CmdReturn(),gold);
-            else Label(content,"Esperando a tu amigo para volver a la sala.",20);
-            Action(content,"SALIR AL MENÚ",()=>SoftwareGuysNetworkManager.Instance.Leave());
-        }
+        void BuildResults()=>BuildChampionshipResults();
         void BuildSettings()
         {
             var title=FixedLabel(new Vector2(.2f,.86f),new Vector2(.8f,.97f),"AJUSTA TU EXPERIENCIA",36);title.fontStyle=FontStyles.Bold;
@@ -344,7 +329,7 @@ namespace SoftwareGuys
         void BuildInfo()
         {
             content=Panel(page.ToUpperInvariant(),new Vector2(.15f,.1f),new Vector2(.85f,.9f));
-            string text=page=="Cómo jugar"?"¡BIENVENIDO A LA AVENTURA!\n\nWASD: corre · Espacio: salta\nRatón: mira a tu alrededor · Escape: descansa\n1: saludo · 2: baile loco · 3: robot · 4: victoria · 5: aplausos\n\nSigue las flechas y toca todas las banderas.\nEmpiezas como NOVATO: ¡avanza hasta ser SENIOR!\nSi caes, vuelves a la última bandera.\nLuz ámbar: ¡los pinchos están por salir!\nEspera a que pase la maza y busca tu momento.\n¡Mira a los lados! Los tiburones cruzan volando.\nDebajo hay nubes. Si caes, vuelve a intentarlo.\n\nEn práctica puedes aprender a tu ritmo.\nPara jugar en grupo, creen una sala y pulsen ¡ESTOY LISTO!.":"SOFTWARE GUYS\nPersonajes: SOFTWARITOS\n\nProyecto universitario · Unity 3D y C#\nRed: Mirror Networking + KCP (MIT)\nSoftwaritos y audio: creación propia\nInterfaz y detalles 3D: Kenney (CC0)\nNubes: WickedInsignia (CC0)\nReferencia artística: anexos aportados por el usuario\nHoja de modelado: generada con la herramienta de imágenes\n\nTodos los personajes y accesorios son gratuitos.\nLicencias detalladas en ASSETS_LICENSES.md";
+            string text=page=="Cómo jugar"?"¡BIENVENIDO A LA AVENTURA!\n\nWASD: corre · Espacio: salta\nRatón: mira a tu alrededor · Escape: descansa\n1–5: tus cinco emotes equipados en el menú\n\nSigue las flechas y toca todas las banderas.\nEmpiezas como NOVATO: ¡avanza hasta ser SENIOR!\nSi caes, vuelves a la última bandera.\nLuz ámbar: ¡los pinchos están por salir!\nEspera a que pase la maza y busca tu momento.\n¡Mira a los lados! Los tiburones cruzan volando.\nDebajo hay nubes. Si caes, vuelve a intentarlo.\n\nEn práctica puedes aprender a tu ritmo.\nPara jugar en grupo, creen una sala y pulsen ¡ESTOY LISTO!.":"SOFTWARE GUYS\nPersonajes: SOFTWARITOS\n\nProyecto universitario · Unity 3D y C#\nRed: Mirror Networking + KCP (MIT)\nSoftwaritos y audio: creación propia\nInterfaz y detalles 3D: Kenney (CC0)\nNubes: WickedInsignia (CC0)\nReferencia artística: anexos aportados por el usuario\nHoja de modelado: generada con la herramienta de imágenes\n\nTodos los personajes y accesorios son gratuitos.\nLicencias detalladas en ASSETS_LICENSES.md";
             var label=Label(content,text,25);label.GetComponent<LayoutElement>().preferredHeight=420;
             Action(content,"VOLVER",()=>Navigate("Inicio"),gold);
         }

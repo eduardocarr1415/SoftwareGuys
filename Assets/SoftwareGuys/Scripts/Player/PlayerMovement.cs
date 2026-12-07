@@ -1,4 +1,4 @@
-using Mirror;
+﻿using Mirror;
 using UnityEngine;
 
 namespace SoftwareGuys
@@ -23,7 +23,7 @@ namespace SoftwareGuys
             Vector2 move = blocked ? Vector2.zero : Vector2.ClampMagnitude(new Vector2(Input.GetAxisRaw("Horizontal"),Input.GetAxisRaw("Vertical")),1);
             bool jump = !blocked && Input.GetKeyDown(KeyCode.Space);
             if(Debug.isDebugBuild && DevelopmentChecks.AutoDrive){move=DevelopmentChecks.AutoInput;jump=DevelopmentChecks.AutoJump;}
-            if(!blocked)for(int i=0;i<5;i++)if(Input.GetKeyDown((KeyCode)((int)KeyCode.Alpha1+i))||Input.GetKeyDown((KeyCode)((int)KeyCode.Keypad1+i)))player.CmdEmote(i);
+            if(!blocked)for(int i=0;i<5;i++)if(Input.GetKeyDown((KeyCode)((int)KeyCode.Alpha1+i))||Input.GetKeyDown((KeyCode)((int)KeyCode.Keypad1+i)))player.CmdEquippedEmote(i);
             if (NetworkTime.localTime >= nextSend || jump)
             { nextSend = NetworkTime.localTime + 1.0/30; CmdInput(move, PlayerCameraController.Yaw, jump); }
         }

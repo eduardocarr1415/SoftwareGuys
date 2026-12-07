@@ -1,4 +1,20 @@
-﻿## Personaje, música y mundos diferentes — 7 de diciembre de 2026
+﻿## Campeonato de dos rondas - 7 de diciembre de 2026
+
+- EditMode: **79/79 aprobadas**, incluidas las cinco comprobaciones nuevas de puntos, desempates, equipamiento de emotes, secuencia del puente y peligros nocturnos. Resultado: `Evidence/Tests/championship-editmode.xml`.
+- Reaparición: se comprueba en la misma llamada que vuelve a la bandera, sin estado de muerte, derribo ni espera de reaparición. No se bloquea el control por el filtro que evita contar dos veces la misma caída.
+- Clasificación: servidor recalcula el puesto cada 0,1 segundos. Dos adelantamientos opuestos cambian el líder; los números de píxeles y el HUD usan el mismo estado sincronizado.
+- Noche: 32 trampas principales (10 puertas, 8 prensas, 5 rodillos, 9 láseres) y seis patrullas adicionales (3 virus, 3 robots). Colisiones reales con virus y robot aplicaron lanzamiento y derribo. El puente avanza hacia la salida, con ciclo de 14,5 s, apoyo de 10,5 s y tres bloques de descanso permanentes.
+- Campeonato: día, tabla intermedia, noche y podio por suma de puntos. La primera llegada no cierra la ronda por tiempo; se espera a todos los participantes conectados. La prueba invierte el orden de llegada en la noche y verifica el resultado acumulado.
+- Emotes: doce identificadores reproducibles, selección de cinco teclas en menú, intercambio de duplicados, validación y persistencia. Poses procedurales propias, sin archivos importados de Fortnite.
+- Windows: compilación correcta. Host y cliente locales verificaron el campeonato completo y la recepción de puntos y puestos; una galería individual también finalizó con cero fallos. Registros locales `championship-gallery.log`, `championship-verified-host.log` y `championship-verified-client.log`. Resumen: `Evidence/Tests/championship-runtime.json` (51 comprobaciones host y 2 del cliente). Los intentos de arranque simultáneo que agotaron el plazo no se consideran evidencia aprobada.
+- Límites: los diagnósticos registran banderas desde el servidor para probar llegada y puntuación; **no acreditan una partida manual completa**. Sigue pendiente probar en dos computadoras físicas y ajustar dificultad con usuarios.
+- Informe integral: `Informes/Informe_Software_Guys.docx` y `.pdf`, ocho páginas. Incluye herramientas, arquitectura, arte, física, red, enseñanza, audio, controles, distribución y licencias.
+
+Las secciones siguientes son evidencia histórica; los requisitos sustituidos (computadora de victoria, espera de muerte, taller y mapas independientes) no describen la versión actual.
+
+---
+
+## Personaje, música y mundos diferentes — 7 de diciembre de 2026
 
 - Compilación Windows: Succeeded. EditMode: 74/74 aprobadas.
 - Personaje: escala uniforme 0,85 en los prefabs de jugador y apariencia, incluidos accesorios y colisión. La vista de selección mantiene su zoom de presentación.

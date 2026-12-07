@@ -13,7 +13,7 @@ namespace SoftwareGuys.Tests
                 bounds.Encapsulate(box.transform.TransformPoint(box.center+Vector3.Scale(box.size,new Vector3(x,y,z))*.5f));
             return bounds;
         }
-        [TestCase(1)][TestCase(2)]public void NewParkourHasOpenGapsAndDownloadedComputerGoal(int level)
+        [TestCase(1)][TestCase(2)]public void NewParkourHasOpenGapsAndDancingFinishLine(int level)
         {
             var root=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/SoftwareGuys/Generated/Prefabs/PF_Level0"+level+".prefab");
             var platforms=root.GetComponentsInChildren<Transform>(true);Assert.IsFalse(platforms.Any(t=>t.name.StartsWith("Track_")&&t.GetComponent<Collider>()!=null));
@@ -27,8 +27,8 @@ namespace SoftwareGuys.Tests
                 Assert.IsFalse(root.GetComponentsInChildren<BoxCollider>(true).Any(c=>!c.isTrigger&&BoxBounds(c).Contains(middle)),"A hidden floor bridges a final jump");
             }
             var goal=root.GetComponentsInChildren<CourseTrigger>(true).Single(t=>t.kind==TriggerKind.Finish);Assert.Greater(goal.transform.position.z,530);
-            var computer=goal.GetComponentInParent<VictoryComputer>(true);Assert.NotNull(computer);Assert.IsTrue(goal.GetComponent<Collider>().isTrigger);
-            Assert.GreaterOrEqual(computer.GetComponentsInChildren<MeshFilter>(true).Count(f=>AssetDatabase.GetAssetPath(f.sharedMesh).StartsWith("Assets/ThirdParty/Kenney/furniture-kit/Models/")),3);
+            Assert.NotNull(goal.GetComponentInParent<RaceFinishGate>(true));Assert.IsTrue(goal.GetComponent<Collider>().isTrigger);
+            Assert.AreEqual(0,root.GetComponentsInChildren<VictoryComputer>(true).Length);
         }
     }
 }

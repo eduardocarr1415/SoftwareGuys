@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 namespace SoftwareGuys
 {
@@ -7,7 +7,7 @@ namespace SoftwareGuys
         public static float Yaw { get; private set; }
         float pitch = 24;
         Vector3 velocity,previousFocus;
-        bool hadFocus;
+        bool hadFocus;RacePhase lastPhase;
         void Awake()
         {
             if(PlayerPrefs.GetInt("wideCameraPreset",0)==0)
@@ -18,7 +18,9 @@ namespace SoftwareGuys
         {
             var p = PlayerNetworkController.Local;
             var race = NetworkRaceManager.Instance;
-            bool racing = p != null && race != null && (race.phase == RacePhase.Racing || race.phase == RacePhase.Countdown);
+            bool racing = p != null && race != null && (race.phase == RacePhase.Racing || race.phase == RacePhase.Countdown || race.phase == RacePhase.RoundResults);
+            if(race!=null&&race.phase==RacePhase.Results&&lastPhase!=RacePhase.Results){transform.position=MenuPosition;velocity=Vector3.zero;}
+            if(race!=null)lastPhase=race.phase;
             if (!racing)
             {
                 hadFocus=false;

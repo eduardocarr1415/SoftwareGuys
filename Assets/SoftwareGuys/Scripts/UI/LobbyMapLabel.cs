@@ -1,4 +1,4 @@
-using TMPro;
+﻿using TMPro;
 using UnityEngine;
 
 namespace SoftwareGuys
@@ -7,6 +7,6 @@ namespace SoftwareGuys
     {
         TMP_Text label;
         void Awake()=>label=GetComponent<TMP_Text>();
-        void Update(){var race=NetworkRaceManager.Instance;if(race!=null)label.text="MAPA: "+GameRules.LevelNames[race.level]+$"\n{race.Players.Length}/{SoftwareGuysNetworkManager.Instance.maxConnections} jugadores";}
+        void Update(){var race=NetworkRaceManager.Instance;if(race!=null)label.text="ISLA AVENTURA → FÁBRICA LUNAR"+$"\n{race.Players.Length}/{SoftwareGuysNetworkManager.Instance.maxConnections} jugadores";}
     }
 }

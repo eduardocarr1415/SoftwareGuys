@@ -31,7 +31,7 @@ namespace SoftwareGuys
         void Update()
         {
             var race=NetworkRaceManager.Instance;
-            int value=race!=null && race.phase is RacePhase.Countdown or RacePhase.Racing?race.level:race!=null && race.phase==RacePhase.Results?-2:-1;
+            int value=race!=null && race.phase is RacePhase.Countdown or RacePhase.Racing or RacePhase.RoundResults?race.level:race!=null && race.phase==RacePhase.Results?-2:-1;
             Show(value,value>=0);
             UpdatePodiumColors(race);
         }
@@ -66,7 +66,7 @@ namespace SoftwareGuys
                 if(Application.isPlaying)Destroy(course.gameObject);else DestroyImmediate(course.gameObject);
                 course=Instantiate(levelTemplates[level]).transform;
                 foreach(var checkpoint in course.GetComponentsInChildren<CourseTrigger>().WhereCheckpointOrder())Checkpoints.Add(checkpoint.transform.position-Vector3.up);
-                CourseTrigger goal=null;foreach(var candidate in course.GetComponentsInChildren<CourseTrigger>())if(candidate.kind==TriggerKind.Finish){goal=candidate;break;}var computer=goal!=null?goal.GetComponentInParent<VictoryComputer>():null;FinishPosition=computer!=null?computer.transform.position:goal!=null?goal.transform.position-Vector3.up:Checkpoints[Checkpoints.Count-1]+Vector3.forward*9;
+                CourseTrigger goal=null;foreach(var candidate in course.GetComponentsInChildren<CourseTrigger>())if(candidate.kind==TriggerKind.Finish){goal=candidate;break;}var gate=goal!=null?goal.GetComponentInParent<RaceFinishGate>():null;FinishPosition=gate!=null?gate.transform.position:goal!=null?goal.transform.position-Vector3.up:Checkpoints[Checkpoints.Count-1]+Vector3.forward*9;
                 Route.Add(StartPosition(0));Route.AddRange(Checkpoints);
                 return;
             }

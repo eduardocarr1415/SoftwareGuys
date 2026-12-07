@@ -1,4 +1,4 @@
-using Mirror;
+﻿using Mirror;
 using UnityEngine;
 
 namespace SoftwareGuys
@@ -36,8 +36,8 @@ namespace SoftwareGuys
             {
                 if(player.dead)return player.waterDeath?SoftwaritoAnimationState.WaterDeath:SoftwaritoAnimationState.VoidDeath;
                 var race=NetworkRaceManager.Instance;
-                if(race!=null&&race.phase==RacePhase.Results)return player.place==1?SoftwaritoAnimationState.Dance:SoftwaritoAnimationState.Sad;
-                if(player.place>0)return SoftwaritoAnimationState.Victory;
+                if(race!=null&&race.phase==RacePhase.Results)return SoftwaritoAnimationState.Dance;
+                if(player.place>0)return SoftwaritoAnimationState.Dance;
                 if(time<player.respawnUntil)return SoftwaritoAnimationState.Respawn;
                 if(time<player.knockdownUntil)return SoftwaritoAnimationState.Knockdown;
                 double impact=player.impactUntil-time;
@@ -107,6 +107,13 @@ namespace SoftwareGuys
                     case 1:lx=Mathf.Sin(t)*48;rx=-lx;lz=65+Mathf.Cos(t)*25;rz=-65+Mathf.Cos(t)*25;roll=Mathf.Sin(t)*10;legL=Mathf.Sin(t)*24;legR=-legL;targetBob=Mathf.Abs(Mathf.Sin(t))*.09f;break;
                     case 2:float snap=Mathf.Round(Mathf.Sin(t)*2)/2;lx=-70;rx=-20;lz=20+snap*30;rz=-70+snap*25;hy=snap*28;lean=snap*8;legL=snap*12;break;
                     case 3:lz=120;rz=-120;lx=rx=-15;targetBob=Mathf.Abs(Mathf.Sin(t))*.14f;break;
+                    case 5:lx=-15;lz=5;rx=-95;rz=-10;ry=-20;legL=Mathf.Max(0,Mathf.Sin(t))*65;legR=Mathf.Max(0,-Mathf.Sin(t))*65;roll=Mathf.Sin(t)*12;hy=-10;targetBob=Mathf.Abs(Mathf.Sin(t))*.07f;break;
+                    case 6:lx=rx=Mathf.Sin(t)*70;lz=12;rz=-12;roll=-Mathf.Sin(t)*13;legL=Mathf.Sin(t)*15;legR=-legL;break;
+                    case 7:lx=-30;rx=-120+Mathf.Sin(t)*35;lz=25;rz=-35;hy=Mathf.Sin(t)*18;legL=Mathf.Sin(t)*25;legR=-legL;break;
+                    case 8:lx=25;rx=-25;lz=40;rz=-40;legL=Mathf.Sin(t*1.4f)*48;legR=-legL;roll=Mathf.Sin(t*.7f)*8;targetBob=Mathf.Abs(Mathf.Cos(t*1.4f))*.08f;break;
+                    case 9:lx=rx=-85;lz=20;rz=-20;ly=45;ry=-45;hx=-12;targetBob=Mathf.Sin(t*.5f)*.025f;break;
+                    case 10:lx=-80+Mathf.Sin(t)*35;rx=-80+Mathf.Cos(t)*35;lz=65;rz=-65;hy=Mathf.Round(Mathf.Sin(t)*3)*9;lean=Mathf.Sin(t*.5f)*14;legL=-20;legR=20;break;
+                    case 11:lx=-110;rx=30;lz=80;rz=-60;lean=28+Mathf.Sin(t)*20;roll=Mathf.Sin(t)*22;legL=-65;legR=Mathf.Sin(t)*60;targetBob=-.12f;break;
                     case 4:lx=rx=-90;lz=rz=0;ly=55+Mathf.Abs(Mathf.Sin(t*1.6f))*25;ry=-ly;hx=-4;break;
                 }
             }

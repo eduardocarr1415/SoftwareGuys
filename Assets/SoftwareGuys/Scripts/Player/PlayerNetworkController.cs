@@ -1,4 +1,4 @@
-using Mirror;
+﻿using Mirror;
 using UnityEngine;
 
 namespace SoftwareGuys
@@ -39,16 +39,22 @@ namespace SoftwareGuys
         public Rigidbody Body { get; private set; }
         public PlayerMovement Movement { get; private set; }
         public GameSettings Settings => SoftwareGuysNetworkManager.Instance.settings;
-        double respawnAt;
+        double nextRespawn;
+        [SyncVar] public int liveRank=1,roundOnePoints,roundTwoPoints,completedRounds,totalFalls;
+        [SyncVar] public double roundOneTime,roundTwoTime;
+        [SyncVar] public uint equippedEmotes=EmoteLoadout.Default;
+        public int TotalScore=>roundOnePoints+roundTwoPoints;
+        public double TotalTime=>roundOneTime+roundTwoTime;
         double nextAppearance;
 
-        void Awake() { Body = GetComponent<Rigidbody>(); Movement = GetComponent<PlayerMovement>(); }
+        void Awake() { Body = GetComponent<Rigidbody>(); Movement = GetComponent<PlayerMovement>(); if(GetComponent<PlayerRankBadge>()==null)gameObject.AddComponent<PlayerRankBadge>(); }
         public override void OnStartClient() { Body.isKinematic = !isServer; }
         public override void OnStartLocalPlayer()
         {
             Local = this;
             CmdAppearance(PlayerPrefs.GetString("playerName", "Jugador"), PlayerPrefs.GetInt("character"), PlayerPrefs.GetInt("outfit"), PlayerPrefs.GetInt("accessory"));
             CmdStyle(PlayerPrefs.GetInt("paint",PlayerPrefs.GetInt("character")),PlayerPrefs.GetInt("pattern"));
+            CmdEquipEmotes(EmoteLoadout.Load());
         }
         void OnDestroy() { if (Local == this) Local = null; }
 
@@ -71,7 +77,10 @@ namespace SoftwareGuys
             paint=color;pattern=design;ready=false;
         }
         public bool CanEmote(int value,double now)=>NetworkRaceManager.Instance!=null&&GameRules.EmoteAllowed(value,dead,now<knockdownUntil,NetworkRaceManager.Instance.phase==RacePhase.Countdown,now<nextEmote);
-        [Command] public void CmdEmote(int value)
+        [Command] public void CmdEquipEmotes(uint packed){if(NetworkRaceManager.Instance.phase!=RacePhase.Lobby||!EmoteLoadout.Valid(packed))return;equippedEmotes=packed;ready=false;}
+        [Command] public void CmdEquippedEmote(int slot){if(slot>=0&&slot<5)PlayEmote(EmoteLoadout.At(equippedEmotes,slot));}
+        [Command] public void CmdEmote(int value)=>PlayEmote(value);
+        [Server] void PlayEmote(int value)
         {
             if(!CanEmote(value,NetworkTime.time))return;
             emote=value;emoteStarted=NetworkTime.time;emoteUntil=emoteStarted+3.4;nextEmote=emoteStarted+.45;
@@ -84,9 +93,11 @@ namespace SoftwareGuys
         [Command] public void CmdSelectLevel(int value) { if (IsHost) NetworkRaceManager.Instance.SelectLevel(value); }
         [Command] public void CmdReturn() { if (IsHost) NetworkRaceManager.Instance.ReturnToLobby(); }
 
+        [Server] public void ResetTournament(){roundOneTime=roundTwoTime=0;roundOnePoints=roundTwoPoints=completedRounds=totalFalls=0;}
+
         [Server]
         public void ResetRace(Vector3 position)
-        { checkpoint = -1; falls = 0; place = 0; finishTime = 0; dead = false;knockdownUntil=impactUntil=portalUntil=0;nextImpactAllowed=0; StopMotion(); Teleport(position, Quaternion.identity); }
+        { checkpoint = -1; falls = 0; place = 0; finishTime = 0; dead = false;knockdownUntil=impactUntil=portalUntil=0;nextImpactAllowed=nextRespawn=0;respawnUntil=0; StopMotion(); Teleport(position, Quaternion.identity); }
 
         [Server] public void StopMotion() { CancelEmote(); Movement.ClearInput(); Body.linearVelocity = Vector3.zero; Body.angularVelocity = Vector3.zero;knockdownUntil=0; }
         [Server] public void Teleport(Vector3 position, Quaternion rotation) { GetComponent<NetworkTransformReliable>().ServerTeleport(position, rotation); Body.position = position; Body.rotation = rotation; }
@@ -101,23 +112,16 @@ namespace SoftwareGuys
         }
 
         [Server]
-        public void Die(bool water = false)
+        public void Die(bool water=false)
         {
-            if (dead || place > 0 || NetworkRaceManager.Instance.phase != RacePhase.Racing) return;
-            dead = true; waterDeath=water; falls++; StopMotion(); respawnAt = NetworkTime.time + Settings.respawnDelay;
-            RpcFeedback(water?(byte)2:(byte)7);
+            if(place>0||NetworkRaceManager.Instance.phase!=RacePhase.Racing||NetworkTime.time<nextRespawn)return;
+            nextRespawn=NetworkTime.time+.15;falls++;totalFalls++;
+            StopMotion();dead=false;waterDeath=false;impactUntil=knockdownUntil=respawnUntil=portalUntil=0;
+            motion=verticalSpeed=0;grounded=false;nextImpactAllowed=NetworkTime.time+.55;
+            Vector3 spawn=checkpoint<0?CourseBuilder.Instance.StartPosition(slot):CourseBuilder.Instance.Checkpoints[checkpoint]+Vector3.up*.08f;
+            Teleport(spawn,Quaternion.identity);RpcFeedback(3);
         }
-
-        [ServerCallback]
-        void Update()
-        {
-            if (transform.position.y < -5) Die();
-            if (dead && NetworkTime.time >= respawnAt)
-            {
-                Vector3 spawn = checkpoint < 0 ? CourseBuilder.Instance.StartPosition(slot) : CourseBuilder.Instance.Checkpoints[checkpoint] + Vector3.up * 1.1f;
-                StopMotion(); Teleport(spawn, Quaternion.identity); dead = false;respawnUntil=NetworkTime.time+.5; RpcFeedback(3);
-            }
-        }
+        [ServerCallback] void Update(){if(transform.position.y< -5)Die();}
 
         [ClientRpc]
         public void RpcFeedback(byte type)

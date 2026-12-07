@@ -1,370 +1,388 @@
 <?xml version="1.0" encoding="utf-8"?>
-<test-run id="2" testcasecount="74" result="Passed" total="74" passed="74" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 13:12:35Z" end-time="2026-12-07 13:12:36Z" duration="0,4589084">
-  <test-suite type="TestSuite" id="1000" name="Software Guys" fullname="Software Guys" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-07 13:12:35Z" end-time="2026-12-07 13:12:36Z" duration="0.458908" total="74" passed="74" failed="0" inconclusive="0" skipped="0" asserts="0">
+<test-run id="2" testcasecount="79" result="Passed" total="79" passed="79" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0,7618038">
+  <test-suite type="TestSuite" id="1000" name="Software Guys" fullname="Software Guys" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.761804" total="79" passed="79" failed="0" inconclusive="0" skipped="0" asserts="0">
     <properties>
       <property name="platform" value="EditMode" />
     </properties>
-    <test-suite type="Assembly" id="1094" name="SoftwareGuys.Tests.dll" fullname="C:/Users/soyel/Desktop/SEPTIMO SEMESTRE/VIDEOJUEGOS/GAMERFEST/Library/ScriptAssemblies/SoftwareGuys.Tests.dll" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-07 13:12:35Z" end-time="2026-12-07 13:12:36Z" duration="0.417909" total="74" passed="74" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <test-suite type="Assembly" id="1100" name="SoftwareGuys.Tests.dll" fullname="C:/Users/soyel/Desktop/SEPTIMO SEMESTRE/VIDEOJUEGOS/GAMERFEST/Library/ScriptAssemblies/SoftwareGuys.Tests.dll" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.672172" total="79" passed="79" failed="0" inconclusive="0" skipped="0" asserts="0">
       <properties>
-        <property name="_PID" value="15284" />
+        <property name="_PID" value="27476" />
         <property name="_APPDOMAIN" value="Unity Child Domain" />
         <property name="platform" value="EditMode" />
         <property name="EditorOnly" value="True" />
       </properties>
-      <test-suite type="TestSuite" id="1095" name="SoftwareGuys" fullname="SoftwareGuys" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-07 13:12:35Z" end-time="2026-12-07 13:12:36Z" duration="0.414932" total="74" passed="74" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <test-suite type="TestSuite" id="1101" name="SoftwareGuys" fullname="SoftwareGuys" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.669240" total="79" passed="79" failed="0" inconclusive="0" skipped="0" asserts="0">
         <properties />
-        <test-suite type="TestSuite" id="1096" name="Tests" fullname="SoftwareGuys.Tests" runstate="Runnable" testcasecount="74" result="Passed" start-time="2026-12-07 13:12:35Z" end-time="2026-12-07 13:12:36Z" duration="0.409191" total="74" passed="74" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <test-suite type="TestSuite" id="1102" name="Tests" fullname="SoftwareGuys.Tests" runstate="Runnable" testcasecount="79" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.665190" total="79" passed="79" failed="0" inconclusive="0" skipped="0" asserts="0">
           <properties />
-          <test-suite type="TestFixture" id="1001" name="DangerUpdateTests" fullname="SoftwareGuys.Tests.DangerUpdateTests" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.146572" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1001" name="ChampionshipTests" fullname="SoftwareGuys.Tests.ChampionshipTests" classname="SoftwareGuys.Tests.ChampionshipTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:05Z" duration="0.120625" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-suite type="ParameterizedMethod" id="1012" name="BothMapsContainPersistedDangerAndAllCheckpoints" fullname="SoftwareGuys.Tests.DangerUpdateTests.BothMapsContainPersistedDangerAndAllCheckpoints" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.131754" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-case id="1003" name="AggregatePointsWinBeforeTimeAndTieUsesTimeThenSlot" fullname="SoftwareGuys.Tests.ChampionshipTests.AggregatePointsWinBeforeTimeAndTieUsesTimeThenSlot" methodname="AggregatePointsWinBeforeTimeAndTieUsesTimeThenSlot" classname="SoftwareGuys.Tests.ChampionshipTests" runstate="Runnable" seed="534048696" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:05Z" duration="0.012464" asserts="0">
               <properties />
-              <test-case id="1010" name="BothMapsContainPersistedDangerAndAllCheckpoints(1)" fullname="SoftwareGuys.Tests.DangerUpdateTests.BothMapsContainPersistedDangerAndAllCheckpoints(1)" methodname="BothMapsContainPersistedDangerAndAllCheckpoints" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="2087851416" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.076319" asserts="0">
+            </test-case>
+            <test-case id="1005" name="BridgeWaveTravelsForwardWithLongerSafeWindow" fullname="SoftwareGuys.Tests.ChampionshipTests.BridgeWaveTravelsForwardWithLongerSafeWindow" methodname="BridgeWaveTravelsForwardWithLongerSafeWindow" classname="SoftwareGuys.Tests.ChampionshipTests" runstate="Runnable" seed="1116637885" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:05Z" duration="0.001398" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1002" name="FasterTimeEarnsMorePointsAndInvalidTimeEarnsNothing" fullname="SoftwareGuys.Tests.ChampionshipTests.FasterTimeEarnsMorePointsAndInvalidTimeEarnsNothing" methodname="FasterTimeEarnsMorePointsAndInvalidTimeEarnsNothing" classname="SoftwareGuys.Tests.ChampionshipTests" runstate="Runnable" seed="148752054" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:05Z" duration="0.003549" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1004" name="FiveSlotLoadoutSwapsDuplicatesAndRejectsCorruption" fullname="SoftwareGuys.Tests.ChampionshipTests.FiveSlotLoadoutSwapsDuplicatesAndRejectsCorruption" methodname="FiveSlotLoadoutSwapsDuplicatesAndRejectsCorruption" classname="SoftwareGuys.Tests.ChampionshipTests" runstate="Runnable" seed="1390125986" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:05Z" duration="0.000874" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1006" name="NightHasExtraCyberTrapsAndSafeBridgeAnchors" fullname="SoftwareGuys.Tests.ChampionshipTests.NightHasExtraCyberTrapsAndSafeBridgeAnchors" methodname="NightHasExtraCyberTrapsAndSafeBridgeAnchors" classname="SoftwareGuys.Tests.ChampionshipTests" runstate="Runnable" seed="394665492" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:05Z" duration="0.085156" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1007" name="DangerUpdateTests" fullname="SoftwareGuys.Tests.DangerUpdateTests" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:06Z" duration="0.162965" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1018" name="BothMapsContainPersistedDangerAndAllCheckpoints" fullname="SoftwareGuys.Tests.DangerUpdateTests.BothMapsContainPersistedDangerAndAllCheckpoints" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:06Z" duration="0.141691" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1016" name="BothMapsContainPersistedDangerAndAllCheckpoints(1)" fullname="SoftwareGuys.Tests.DangerUpdateTests.BothMapsContainPersistedDangerAndAllCheckpoints(1)" methodname="BothMapsContainPersistedDangerAndAllCheckpoints" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="1545898899" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:05Z" duration="0.094568" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1011" name="BothMapsContainPersistedDangerAndAllCheckpoints(2)" fullname="SoftwareGuys.Tests.DangerUpdateTests.BothMapsContainPersistedDangerAndAllCheckpoints(2)" methodname="BothMapsContainPersistedDangerAndAllCheckpoints" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="119010747" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.051377" asserts="0">
+              <test-case id="1017" name="BothMapsContainPersistedDangerAndAllCheckpoints(2)" fullname="SoftwareGuys.Tests.DangerUpdateTests.BothMapsContainPersistedDangerAndAllCheckpoints(2)" methodname="BothMapsContainPersistedDangerAndAllCheckpoints" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="196929769" result="Passed" start-time="2026-12-07 21:14:05Z" end-time="2026-12-07 21:14:06Z" duration="0.045246" asserts="0">
                 <properties />
               </test-case>
             </test-suite>
-            <test-case id="1009" name="SpikeMeshPointsUpAndHasVisibleSides" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikeMeshPointsUpAndHasVisibleSides" methodname="SpikeMeshPointsUpAndHasVisibleSides" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="159300541" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.001949" asserts="0">
+            <test-case id="1015" name="SpikeMeshPointsUpAndHasVisibleSides" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikeMeshPointsUpAndHasVisibleSides" methodname="SpikeMeshPointsUpAndHasVisibleSides" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="273189618" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.007394" asserts="0">
               <properties />
             </test-case>
-            <test-suite type="ParameterizedMethod" id="1008" name="SpikesHaveSafeAndActiveWindows" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.007178" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1014" name="SpikesHaveSafeAndActiveWindows" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.007297" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1002" name="SpikesHaveSafeAndActiveWindows(0,False)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(0,False)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="1142472066" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.001988" asserts="0">
+              <test-case id="1008" name="SpikesHaveSafeAndActiveWindows(0,False)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(0,False)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="1132644250" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.003244" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1003" name="SpikesHaveSafeAndActiveWindows(2.8d,False)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(2.8d,False)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="534241479" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.000062" asserts="0">
+              <test-case id="1009" name="SpikesHaveSafeAndActiveWindows(2.8d,False)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(2.8d,False)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="1661113090" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.000102" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1004" name="SpikesHaveSafeAndActiveWindows(3.94d,False)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(3.94d,False)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="736513315" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.000028" asserts="0">
+              <test-case id="1010" name="SpikesHaveSafeAndActiveWindows(3.94d,False)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(3.94d,False)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="797027243" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.000048" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1005" name="SpikesHaveSafeAndActiveWindows(3.96d,True)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(3.96d,True)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="1211198406" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.000024" asserts="0">
+              <test-case id="1011" name="SpikesHaveSafeAndActiveWindows(3.96d,True)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(3.96d,True)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="1651286368" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.000043" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1006" name="SpikesHaveSafeAndActiveWindows(5.39d,True)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(5.39d,True)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="226607951" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.000019" asserts="0">
+              <test-case id="1012" name="SpikesHaveSafeAndActiveWindows(5.39d,True)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(5.39d,True)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="130885916" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.000053" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1007" name="SpikesHaveSafeAndActiveWindows(5.41d,False)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(5.41d,False)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="773546751" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.000019" asserts="0">
+              <test-case id="1013" name="SpikesHaveSafeAndActiveWindows(5.41d,False)" fullname="SoftwareGuys.Tests.DangerUpdateTests.SpikesHaveSafeAndActiveWindows(5.41d,False)" methodname="SpikesHaveSafeAndActiveWindows" classname="SoftwareGuys.Tests.DangerUpdateTests" runstate="Runnable" seed="650551272" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.000033" asserts="0">
                 <properties />
               </test-case>
             </test-suite>
           </test-suite>
-          <test-suite type="TestFixture" id="1013" name="DistinctWorldTests" fullname="SoftwareGuys.Tests.DistinctWorldTests" classname="SoftwareGuys.Tests.DistinctWorldTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.016236" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1019" name="DistinctWorldTests" fullname="SoftwareGuys.Tests.DistinctWorldTests" classname="SoftwareGuys.Tests.DistinctWorldTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.034445" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1015" name="PlayerAndAccessoriesHaveUniformSmallerScale" fullname="SoftwareGuys.Tests.DistinctWorldTests.PlayerAndAccessoriesHaveUniformSmallerScale" methodname="PlayerAndAccessoriesHaveUniformSmallerScale" classname="SoftwareGuys.Tests.DistinctWorldTests" runstate="Runnable" seed="1624862590" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.005618" asserts="0">
+            <test-case id="1021" name="PlayerAndAccessoriesHaveUniformSmallerScale" fullname="SoftwareGuys.Tests.DistinctWorldTests.PlayerAndAccessoriesHaveUniformSmallerScale" methodname="PlayerAndAccessoriesHaveUniformSmallerScale" classname="SoftwareGuys.Tests.DistinctWorldTests" runstate="Runnable" seed="485381165" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.014600" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1016" name="RaceMusicTracksAreDifferentAndLongEnoughToLoop" fullname="SoftwareGuys.Tests.DistinctWorldTests.RaceMusicTracksAreDifferentAndLongEnoughToLoop" methodname="RaceMusicTracksAreDifferentAndLongEnoughToLoop" classname="SoftwareGuys.Tests.DistinctWorldTests" runstate="Runnable" seed="1942538874" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.001886" asserts="0">
+            <test-case id="1022" name="RaceMusicTracksAreDifferentAndLongEnoughToLoop" fullname="SoftwareGuys.Tests.DistinctWorldTests.RaceMusicTracksAreDifferentAndLongEnoughToLoop" methodname="RaceMusicTracksAreDifferentAndLongEnoughToLoop" classname="SoftwareGuys.Tests.DistinctWorldTests" runstate="Runnable" seed="616981615" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.001980" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1014" name="WorldsUseDifferentTrapsAndDifferentRoutes" fullname="SoftwareGuys.Tests.DistinctWorldTests.WorldsUseDifferentTrapsAndDifferentRoutes" methodname="WorldsUseDifferentTrapsAndDifferentRoutes" classname="SoftwareGuys.Tests.DistinctWorldTests" runstate="Runnable" seed="122276758" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.007660" asserts="0">
+            <test-case id="1020" name="WorldsUseDifferentTrapsAndDifferentRoutes" fullname="SoftwareGuys.Tests.DistinctWorldTests.WorldsUseDifferentTrapsAndDifferentRoutes" methodname="WorldsUseDifferentTrapsAndDifferentRoutes" classname="SoftwareGuys.Tests.DistinctWorldTests" runstate="Runnable" seed="872732295" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.012955" asserts="0">
               <properties />
             </test-case>
           </test-suite>
-          <test-suite type="TestFixture" id="1017" name="FrontendInteractionTests" fullname="SoftwareGuys.Tests.FrontendInteractionTests" classname="SoftwareGuys.Tests.FrontendInteractionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 13:12:32Z" end-time="2026-12-07 13:12:33Z" duration="0.203960" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1023" name="FrontendInteractionTests" fullname="SoftwareGuys.Tests.FrontendInteractionTests" classname="SoftwareGuys.Tests.FrontendInteractionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 21:14:09Z" end-time="2026-12-07 21:14:10Z" duration="0.274060" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1018" name="CrownAlwaysHasCanvasRenderer" fullname="SoftwareGuys.Tests.FrontendInteractionTests.CrownAlwaysHasCanvasRenderer" methodname="CrownAlwaysHasCanvasRenderer" classname="SoftwareGuys.Tests.FrontendInteractionTests" runstate="Runnable" seed="243256948" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:30Z" duration="0.006351" asserts="0">
+            <test-case id="1024" name="CrownAlwaysHasCanvasRenderer" fullname="SoftwareGuys.Tests.FrontendInteractionTests.CrownAlwaysHasCanvasRenderer" methodname="CrownAlwaysHasCanvasRenderer" classname="SoftwareGuys.Tests.FrontendInteractionTests" runstate="Runnable" seed="645387450" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:06Z" duration="0.015557" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1019" name="DecorativeCrownDoesNotBlockButtonClick" fullname="SoftwareGuys.Tests.FrontendInteractionTests.DecorativeCrownDoesNotBlockButtonClick" methodname="DecorativeCrownDoesNotBlockButtonClick" classname="SoftwareGuys.Tests.FrontendInteractionTests" runstate="Runnable" seed="2059197196" result="Passed" start-time="2026-12-07 13:12:30Z" end-time="2026-12-07 13:12:33Z" duration="2.594984" asserts="0">
+            <test-case id="1025" name="DecorativeCrownDoesNotBlockButtonClick" fullname="SoftwareGuys.Tests.FrontendInteractionTests.DecorativeCrownDoesNotBlockButtonClick" methodname="DecorativeCrownDoesNotBlockButtonClick" classname="SoftwareGuys.Tests.FrontendInteractionTests" runstate="Runnable" seed="2020076454" result="Passed" start-time="2026-12-07 21:14:06Z" end-time="2026-12-07 21:14:10Z" duration="4.046478" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
               </properties>
             </test-case>
           </test-suite>
-          <test-suite type="TestFixture" id="1020" name="GameRulesTests" fullname="SoftwareGuys.Tests.GameRulesTests" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.144598" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1026" name="GameRulesTests" fullname="SoftwareGuys.Tests.GameRulesTests" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="27" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.206698" total="27" passed="27" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1044" name="BitContainsAtLeast25Concepts" fullname="SoftwareGuys.Tests.GameRulesTests.BitContainsAtLeast25Concepts" methodname="BitContainsAtLeast25Concepts" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="837726600" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.008361" asserts="0">
+            <test-case id="1050" name="BitContainsAtLeast25Concepts" fullname="SoftwareGuys.Tests.GameRulesTests.BitContainsAtLeast25Concepts" methodname="BitContainsAtLeast25Concepts" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1317077628" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.009123" asserts="0">
               <properties />
             </test-case>
-            <test-suite type="ParameterizedMethod" id="1027" name="CheckpointsMustBeSequential" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.008136" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1033" name="CheckpointsMustBeSequential" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.008326" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1021" name="CheckpointsMustBeSequential(-1,0,True)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(-1,0,True)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="375129130" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.003573" asserts="0">
+              <test-case id="1027" name="CheckpointsMustBeSequential(-1,0,True)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(-1,0,True)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="274630088" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.005928" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1022" name="CheckpointsMustBeSequential(-1,1,False)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(-1,1,False)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="885436116" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000092" asserts="0">
+              <test-case id="1028" name="CheckpointsMustBeSequential(-1,1,False)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(-1,1,False)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1443092970" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000113" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1023" name="CheckpointsMustBeSequential(0,0,False)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(0,0,False)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1411089705" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000027" asserts="0">
+              <test-case id="1029" name="CheckpointsMustBeSequential(0,0,False)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(0,0,False)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1522027109" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000070" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1024" name="CheckpointsMustBeSequential(0,2,False)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(0,2,False)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="477791260" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000022" asserts="0">
+              <test-case id="1030" name="CheckpointsMustBeSequential(0,2,False)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(0,2,False)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1272252922" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000055" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1025" name="CheckpointsMustBeSequential(8,9,True)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(8,9,True)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1402613349" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000023" asserts="0">
+              <test-case id="1031" name="CheckpointsMustBeSequential(8,9,True)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(8,9,True)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="424502403" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000051" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1026" name="CheckpointsMustBeSequential(9,10,False)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(9,10,False)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="969103357" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000020" asserts="0">
+              <test-case id="1032" name="CheckpointsMustBeSequential(9,10,False)" fullname="SoftwareGuys.Tests.GameRulesTests.CheckpointsMustBeSequential(9,10,False)" methodname="CheckpointsMustBeSequential" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="247271746" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000043" asserts="0">
                 <properties />
               </test-case>
             </test-suite>
-            <test-suite type="ParameterizedMethod" id="1041" name="ConnectionFieldsAreValidated" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.001520" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1047" name="ConnectionFieldsAreValidated" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.002461" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1035" name="ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;7777&quot;,True)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;7777&quot;,True)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1197165582" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000486" asserts="0">
+              <test-case id="1041" name="ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;7777&quot;,True)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;7777&quot;,True)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="2071237304" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000996" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1036" name="ConnectionFieldsAreValidated(&quot;192.168.0.2&quot;,&quot;65535&quot;,True)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;192.168.0.2&quot;,&quot;65535&quot;,True)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1049272809" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000041" asserts="0">
+              <test-case id="1042" name="ConnectionFieldsAreValidated(&quot;192.168.0.2&quot;,&quot;65535&quot;,True)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;192.168.0.2&quot;,&quot;65535&quot;,True)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1812434270" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000088" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1037" name="ConnectionFieldsAreValidated(&quot;999.1.1.1&quot;,&quot;7777&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;999.1.1.1&quot;,&quot;7777&quot;,False)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1952589425" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000024" asserts="0">
+              <test-case id="1043" name="ConnectionFieldsAreValidated(&quot;999.1.1.1&quot;,&quot;7777&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;999.1.1.1&quot;,&quot;7777&quot;,False)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1624602672" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000045" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1038" name="ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;0&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;0&quot;,False)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1750704171" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000023" asserts="0">
+              <test-case id="1044" name="ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;0&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;0&quot;,False)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="780969146" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000044" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1039" name="ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;65536&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;65536&quot;,False)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="151298151" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000022" asserts="0">
+              <test-case id="1045" name="ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;65536&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;65536&quot;,False)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="456243374" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000045" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1040" name="ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;abc&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;abc&quot;,False)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="224127853" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000020" asserts="0">
+              <test-case id="1046" name="ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;abc&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.ConnectionFieldsAreValidated(&quot;127.0.0.1&quot;,&quot;abc&quot;,False)" methodname="ConnectionFieldsAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="666100978" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000027" asserts="0">
                 <properties />
               </test-case>
             </test-suite>
-            <test-suite type="ParameterizedMethod" id="1048" name="CoursesContainOrderedCheckpointsAndFinish" fullname="SoftwareGuys.Tests.GameRulesTests.CoursesContainOrderedCheckpointsAndFinish" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.101441" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1054" name="CoursesContainOrderedCheckpointsAndFinish" fullname="SoftwareGuys.Tests.GameRulesTests.CoursesContainOrderedCheckpointsAndFinish" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.145556" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1046" name="CoursesContainOrderedCheckpointsAndFinish(1)" fullname="SoftwareGuys.Tests.GameRulesTests.CoursesContainOrderedCheckpointsAndFinish(1)" methodname="CoursesContainOrderedCheckpointsAndFinish" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="257984151" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.072888" asserts="0">
+              <test-case id="1052" name="CoursesContainOrderedCheckpointsAndFinish(1)" fullname="SoftwareGuys.Tests.GameRulesTests.CoursesContainOrderedCheckpointsAndFinish(1)" methodname="CoursesContainOrderedCheckpointsAndFinish" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1657056691" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.097600" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1047" name="CoursesContainOrderedCheckpointsAndFinish(2)" fullname="SoftwareGuys.Tests.GameRulesTests.CoursesContainOrderedCheckpointsAndFinish(2)" methodname="CoursesContainOrderedCheckpointsAndFinish" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1108345638" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.027953" asserts="0">
+              <test-case id="1053" name="CoursesContainOrderedCheckpointsAndFinish(2)" fullname="SoftwareGuys.Tests.GameRulesTests.CoursesContainOrderedCheckpointsAndFinish(2)" methodname="CoursesContainOrderedCheckpointsAndFinish" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="898880146" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.047268" asserts="0">
                 <properties />
               </test-case>
             </test-suite>
-            <test-case id="1051" name="ExpressiveActionsHaveEditableClips" fullname="SoftwareGuys.Tests.GameRulesTests.ExpressiveActionsHaveEditableClips" methodname="ExpressiveActionsHaveEditableClips" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="274143513" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.007143" asserts="0">
+            <test-case id="1057" name="ExpressiveActionsHaveEditableClips" fullname="SoftwareGuys.Tests.GameRulesTests.ExpressiveActionsHaveEditableClips" methodname="ExpressiveActionsHaveEditableClips" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1508434696" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.012402" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1042" name="MalformedInputIsRejected" fullname="SoftwareGuys.Tests.GameRulesTests.MalformedInputIsRejected" methodname="MalformedInputIsRejected" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="731539678" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000523" asserts="0">
+            <test-case id="1048" name="MalformedInputIsRejected" fullname="SoftwareGuys.Tests.GameRulesTests.MalformedInputIsRejected" methodname="MalformedInputIsRejected" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="385908148" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000773" asserts="0">
               <properties />
             </test-case>
-            <test-suite type="ParameterizedMethod" id="1034" name="NamesAreValidated" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.003296" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1040" name="NamesAreValidated" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.003989" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1028" name="NamesAreValidated(&quot;&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;&quot;,False)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1289522490" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000377" asserts="0">
+              <test-case id="1034" name="NamesAreValidated(&quot;&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;&quot;,False)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1946321210" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000447" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1029" name="NamesAreValidated(&quot;   &quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;   &quot;,False)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="684000354" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000039" asserts="0">
+              <test-case id="1035" name="NamesAreValidated(&quot;   &quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;   &quot;,False)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="2054163540" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000050" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1030" name="NamesAreValidated(&quot;&lt;b&gt;Player&lt;/b&gt;&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;&lt;b&gt;Player&lt;/b&gt;&quot;,False)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="726387939" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000099" asserts="0">
+              <test-case id="1036" name="NamesAreValidated(&quot;&lt;b&gt;Player&lt;/b&gt;&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;&lt;b&gt;Player&lt;/b&gt;&quot;,False)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1022395023" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000135" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1031" name="NamesAreValidated(&quot;01234567890123456&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;01234567890123456&quot;,False)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="834075943" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000026" asserts="0">
+              <test-case id="1037" name="NamesAreValidated(&quot;01234567890123456&quot;,False)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;01234567890123456&quot;,False)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1990439569" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000032" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1032" name="NamesAreValidated(&quot;NOVA&quot;,True)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;NOVA&quot;,True)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="679390385" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000019" asserts="0">
+              <test-case id="1038" name="NamesAreValidated(&quot;NOVA&quot;,True)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;NOVA&quot;,True)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1903893776" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000033" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1033" name="NamesAreValidated(&quot;  Jugador  &quot;,True)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;  Jugador  &quot;,True)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1176467983" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000020" asserts="0">
+              <test-case id="1039" name="NamesAreValidated(&quot;  Jugador  &quot;,True)" fullname="SoftwareGuys.Tests.GameRulesTests.NamesAreValidated(&quot;  Jugador  &quot;,True)" methodname="NamesAreValidated" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="565906507" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000047" asserts="0">
                 <properties />
               </test-case>
             </test-suite>
-            <test-case id="1045" name="NetworkPlayerHasAuthoritativeTransform" fullname="SoftwareGuys.Tests.GameRulesTests.NetworkPlayerHasAuthoritativeTransform" methodname="NetworkPlayerHasAuthoritativeTransform" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1775298908" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.002970" asserts="0">
+            <test-case id="1051" name="NetworkPlayerHasAuthoritativeTransform" fullname="SoftwareGuys.Tests.GameRulesTests.NetworkPlayerHasAuthoritativeTransform" methodname="NetworkPlayerHasAuthoritativeTransform" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1113742525" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.005155" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1049" name="RoundedShellNormalsPointOutward" fullname="SoftwareGuys.Tests.GameRulesTests.RoundedShellNormalsPointOutward" methodname="RoundedShellNormalsPointOutward" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1272101846" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.002562" asserts="0">
+            <test-case id="1055" name="RoundedShellNormalsPointOutward" fullname="SoftwareGuys.Tests.GameRulesTests.RoundedShellNormalsPointOutward" methodname="RoundedShellNormalsPointOutward" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="185998740" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.004520" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1050" name="TmpResourcesAreIncluded" fullname="SoftwareGuys.Tests.GameRulesTests.TmpResourcesAreIncluded" methodname="TmpResourcesAreIncluded" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1399353560" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.002546" asserts="0">
+            <test-case id="1056" name="TmpResourcesAreIncluded" fullname="SoftwareGuys.Tests.GameRulesTests.TmpResourcesAreIncluded" methodname="TmpResourcesAreIncluded" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1321858236" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.006776" asserts="0">
               <properties />
             </test-case>
-            <test-case id="1043" name="UnknownAppearanceIsRejected" fullname="SoftwareGuys.Tests.GameRulesTests.UnknownAppearanceIsRejected" methodname="UnknownAppearanceIsRejected" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="32817731" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000192" asserts="0">
+            <test-case id="1049" name="UnknownAppearanceIsRejected" fullname="SoftwareGuys.Tests.GameRulesTests.UnknownAppearanceIsRejected" methodname="UnknownAppearanceIsRejected" classname="SoftwareGuys.Tests.GameRulesTests" runstate="Runnable" seed="1992846213" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000251" asserts="0">
               <properties />
             </test-case>
           </test-suite>
-          <test-suite type="TestFixture" id="1052" name="HudPortalTests" fullname="SoftwareGuys.Tests.HudPortalTests" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-12-07 13:12:35Z" end-time="2026-12-07 13:12:36Z" duration="0.245592" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1058" name="HudPortalTests" fullname="SoftwareGuys.Tests.HudPortalTests" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.351738" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-suite type="ParameterizedMethod" id="1059" name="ControlsOnlyAppearAtTheStart" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.002301" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1065" name="ControlsOnlyAppearAtTheStart" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.003589" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1053" name="ControlsOnlyAppearAtTheStart(-3,False,True)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(-3,False,True)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1737013404" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.001419" asserts="0">
+              <test-case id="1059" name="ControlsOnlyAppearAtTheStart(-3,False,True)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(-3,False,True)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1150586682" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.002328" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1054" name="ControlsOnlyAppearAtTheStart(0,False,True)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(0,False,True)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="194463107" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000066" asserts="0">
+              <test-case id="1060" name="ControlsOnlyAppearAtTheStart(0,False,True)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(0,False,True)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="371556134" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000079" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1055" name="ControlsOnlyAppearAtTheStart(4.9d,False,True)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(4.9d,False,True)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1079308981" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000025" asserts="0">
+              <test-case id="1061" name="ControlsOnlyAppearAtTheStart(4.9d,False,True)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(4.9d,False,True)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1361361485" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000029" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1056" name="ControlsOnlyAppearAtTheStart(5,False,False)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(5,False,False)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1203184998" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000022" asserts="0">
+              <test-case id="1062" name="ControlsOnlyAppearAtTheStart(5,False,False)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(5,False,False)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1448317486" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000023" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1057" name="ControlsOnlyAppearAtTheStart(12,False,False)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(12,False,False)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="355146313" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000019" asserts="0">
+              <test-case id="1063" name="ControlsOnlyAppearAtTheStart(12,False,False)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(12,False,False)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1437929148" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000021" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1058" name="ControlsOnlyAppearAtTheStart(1,True,False)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(1,True,False)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="36402135" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.000020" asserts="0">
+              <test-case id="1064" name="ControlsOnlyAppearAtTheStart(1,True,False)" fullname="SoftwareGuys.Tests.HudPortalTests.ControlsOnlyAppearAtTheStart(1,True,False)" methodname="ControlsOnlyAppearAtTheStart" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1476421923" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.000023" asserts="0">
                 <properties />
               </test-case>
             </test-suite>
-            <test-suite type="ParameterizedMethod" id="1073" name="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals" fullname="SoftwareGuys.Tests.HudPortalTests.CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.093884" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1079" name="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals" fullname="SoftwareGuys.Tests.HudPortalTests.CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.149245" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1071" name="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals(1)" fullname="SoftwareGuys.Tests.HudPortalTests.CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals(1)" methodname="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="360876213" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.061859" asserts="0">
+              <test-case id="1077" name="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals(1)" fullname="SoftwareGuys.Tests.HudPortalTests.CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals(1)" methodname="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1135498374" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.097515" asserts="0">
                 <properties />
               </test-case>
-              <test-case id="1072" name="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals(2)" fullname="SoftwareGuys.Tests.HudPortalTests.CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals(2)" methodname="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="425532693" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:33Z" duration="0.031173" asserts="0">
+              <test-case id="1078" name="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals(2)" fullname="SoftwareGuys.Tests.HudPortalTests.CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals(2)" methodname="CoursesHaveCloudsFlyingSharksAndNoSeaOrPortals" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1941766941" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:10Z" duration="0.050613" asserts="0">
                 <properties />
               </test-case>
             </test-suite>
-            <test-case id="1075" name="DecorativeHudDoesNotInterceptMouseAndStartsWithGuideHidden" fullname="SoftwareGuys.Tests.HudPortalTests.DecorativeHudDoesNotInterceptMouseAndStartsWithGuideHidden" methodname="DecorativeHudDoesNotInterceptMouseAndStartsWithGuideHidden" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1949436332" result="Passed" start-time="2026-12-07 13:12:33Z" end-time="2026-12-07 13:12:36Z" duration="2.610831" asserts="0">
+            <test-case id="1081" name="DecorativeHudDoesNotInterceptMouseAndStartsWithGuideHidden" fullname="SoftwareGuys.Tests.HudPortalTests.DecorativeHudDoesNotInterceptMouseAndStartsWithGuideHidden" methodname="DecorativeHudDoesNotInterceptMouseAndStartsWithGuideHidden" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="354748966" result="Passed" start-time="2026-12-07 21:14:10Z" end-time="2026-12-07 21:14:14Z" duration="4.065047" asserts="0">
               <properties>
                 <property name="_JOINTYPE" value="UnityCombinatorial" />
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1069" name="GuideCanBeDisabledAndHidesWhenFalling" fullname="SoftwareGuys.Tests.HudPortalTests.GuideCanBeDisabledAndHidesWhenFalling" methodname="GuideCanBeDisabledAndHidesWhenFalling" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="68569849" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.008503" asserts="0">
+            <test-case id="1075" name="GuideCanBeDisabledAndHidesWhenFalling" fullname="SoftwareGuys.Tests.HudPortalTests.GuideCanBeDisabledAndHidesWhenFalling" methodname="GuideCanBeDisabledAndHidesWhenFalling" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1823369411" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.014102" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-suite type="ParameterizedMethod" id="1068" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.007755" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1074" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.009983" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1060" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(0,False)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(0,False)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="781907517" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.001499" asserts="0">
+              <test-case id="1066" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(0,False)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(0,False)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="2138735383" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.002326" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1061" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(14.9d,False)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(14.9d,False)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1316116128" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000059" asserts="0">
+              <test-case id="1067" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(14.9d,False)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(14.9d,False)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1295449705" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000128" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1062" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(15,True)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(15,True)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="184803229" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000028" asserts="0">
+              <test-case id="1068" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(15,True)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(15,True)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="2088246871" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000089" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1063" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(20.4d,True)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(20.4d,True)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="525784011" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000021" asserts="0">
+              <test-case id="1069" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(20.4d,True)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(20.4d,True)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1852721871" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000034" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1064" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(24.9d,True)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(24.9d,True)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1405869300" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000022" asserts="0">
+              <test-case id="1070" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(24.9d,True)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(24.9d,True)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="149197811" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000029" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1065" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(25,False)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(25,False)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="207261170" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000022" asserts="0">
+              <test-case id="1071" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(25,False)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(25,False)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1401463958" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000036" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1066" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(40,False)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(40,False)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1040515194" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000022" asserts="0">
+              <test-case id="1072" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(40,False)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(40,False)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1164941784" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000030" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1067" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(53,True)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(53,True)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1437121611" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000023" asserts="0">
+              <test-case id="1073" name="GuideIsOccasionalAndHasNoEmptyPersistentPanel(53,True)" fullname="SoftwareGuys.Tests.HudPortalTests.GuideIsOccasionalAndHasNoEmptyPersistentPanel(53,True)" methodname="GuideIsOccasionalAndHasNoEmptyPersistentPanel" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1220028869" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000027" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
             </test-suite>
-            <test-case id="1074" name="RealKenneySpritesAreImportedAndLicensed" fullname="SoftwareGuys.Tests.HudPortalTests.RealKenneySpritesAreImportedAndLicensed" methodname="RealKenneySpritesAreImportedAndLicensed" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="315917248" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.002262" asserts="0">
+            <test-case id="1080" name="RealKenneySpritesAreImportedAndLicensed" fullname="SoftwareGuys.Tests.HudPortalTests.RealKenneySpritesAreImportedAndLicensed" methodname="RealKenneySpritesAreImportedAndLicensed" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1797165734" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.003087" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1070" name="SharksMoveOnlyAcrossTheLaneAtConstantHeightAndCanReverse" fullname="SoftwareGuys.Tests.HudPortalTests.SharksMoveOnlyAcrossTheLaneAtConstantHeightAndCanReverse" methodname="SharksMoveOnlyAcrossTheLaneAtConstantHeightAndCanReverse" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="54470432" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.006306" asserts="0">
+            <test-case id="1076" name="SharksMoveOnlyAcrossTheLaneAtConstantHeightAndCanReverse" fullname="SoftwareGuys.Tests.HudPortalTests.SharksMoveOnlyAcrossTheLaneAtConstantHeightAndCanReverse" methodname="SharksMoveOnlyAcrossTheLaneAtConstantHeightAndCanReverse" classname="SoftwareGuys.Tests.HudPortalTests" runstate="Runnable" seed="1441684546" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.007351" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
           </test-suite>
-          <test-suite type="TestFixture" id="1076" name="PartyUpgradeTests" fullname="SoftwareGuys.Tests.PartyUpgradeTests" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.124887" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1082" name="PartyUpgradeTests" fullname="SoftwareGuys.Tests.PartyUpgradeTests" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.232308" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-case id="1084" name="AllCosmeticsExistInNetworkAndPreviewPrefabs" fullname="SoftwareGuys.Tests.PartyUpgradeTests.AllCosmeticsExistInNetworkAndPreviewPrefabs" methodname="AllCosmeticsExistInNetworkAndPreviewPrefabs" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="737938349" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.014822" asserts="0">
+            <test-case id="1090" name="AllCosmeticsExistInNetworkAndPreviewPrefabs" fullname="SoftwareGuys.Tests.PartyUpgradeTests.AllCosmeticsExistInNetworkAndPreviewPrefabs" methodname="AllCosmeticsExistInNetworkAndPreviewPrefabs" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1352401018" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.031125" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1083" name="FiveEmotesValidateStateAndIndex" fullname="SoftwareGuys.Tests.PartyUpgradeTests.FiveEmotesValidateStateAndIndex" methodname="FiveEmotesValidateStateAndIndex" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="2043863708" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000223" asserts="0">
+            <test-case id="1095" name="GameplayHintsUseSimpleLanguage" fullname="SoftwareGuys.Tests.PartyUpgradeTests.GameplayHintsUseSimpleLanguage" methodname="GameplayHintsUseSimpleLanguage" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1121529758" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.002592" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-case id="1089" name="GameplayHintsUseSimpleLanguage" fullname="SoftwareGuys.Tests.PartyUpgradeTests.GameplayHintsUseSimpleLanguage" methodname="GameplayHintsUseSimpleLanguage" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="132008983" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.001664" asserts="0">
-              <properties>
-                <property name="retryIteration" value="0" />
-                <property name="repeatIteration" value="0" />
-              </properties>
-            </test-case>
-            <test-suite type="ParameterizedMethod" id="1088" name="LongCoursesHaveClearCheckpointZonesAndSharks" fullname="SoftwareGuys.Tests.PartyUpgradeTests.LongCoursesHaveClearCheckpointZonesAndSharks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.080635" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1094" name="LongCoursesHaveClearCheckpointZonesAndSharks" fullname="SoftwareGuys.Tests.PartyUpgradeTests.LongCoursesHaveClearCheckpointZonesAndSharks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.147093" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1086" name="LongCoursesHaveClearCheckpointZonesAndSharks(1)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.LongCoursesHaveClearCheckpointZonesAndSharks(1)" methodname="LongCoursesHaveClearCheckpointZonesAndSharks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="648956226" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.043677" asserts="0">
+              <test-case id="1092" name="LongCoursesHaveClearCheckpointZonesAndSharks(1)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.LongCoursesHaveClearCheckpointZonesAndSharks(1)" methodname="LongCoursesHaveClearCheckpointZonesAndSharks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1193079427" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.070078" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1087" name="LongCoursesHaveClearCheckpointZonesAndSharks(2)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.LongCoursesHaveClearCheckpointZonesAndSharks(2)" methodname="LongCoursesHaveClearCheckpointZonesAndSharks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="455869982" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.029136" asserts="0">
+              <test-case id="1093" name="LongCoursesHaveClearCheckpointZonesAndSharks(2)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.LongCoursesHaveClearCheckpointZonesAndSharks(2)" methodname="LongCoursesHaveClearCheckpointZonesAndSharks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1731249719" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.064446" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
             </test-suite>
-            <test-case id="1077" name="NewAppearanceBoundsAndColorsAreValidated" fullname="SoftwareGuys.Tests.PartyUpgradeTests.NewAppearanceBoundsAndColorsAreValidated" methodname="NewAppearanceBoundsAndColorsAreValidated" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1475968895" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000284" asserts="0">
+            <test-case id="1083" name="NewAppearanceBoundsAndColorsAreValidated" fullname="SoftwareGuys.Tests.PartyUpgradeTests.NewAppearanceBoundsAndColorsAreValidated" methodname="NewAppearanceBoundsAndColorsAreValidated" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="2048548075" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000525" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
-            <test-suite type="ParameterizedMethod" id="1082" name="PlayersAdvanceThroughFriendlyRanks" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.003539" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1088" name="PlayersAdvanceThroughFriendlyRanks" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.009042" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1078" name="PlayersAdvanceThroughFriendlyRanks(-1,&quot;NOVATO&quot;)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks(-1,&quot;NOVATO&quot;)" methodname="PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="499410516" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000586" asserts="0">
+              <test-case id="1084" name="PlayersAdvanceThroughFriendlyRanks(-1,&quot;NOVATO&quot;)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks(-1,&quot;NOVATO&quot;)" methodname="PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1804831062" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000678" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1079" name="PlayersAdvanceThroughFriendlyRanks(3,&quot;JUNIOR&quot;)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks(3,&quot;JUNIOR&quot;)" methodname="PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1919949562" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000041" asserts="0">
+              <test-case id="1085" name="PlayersAdvanceThroughFriendlyRanks(3,&quot;JUNIOR&quot;)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks(3,&quot;JUNIOR&quot;)" methodname="PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1323297572" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000068" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1080" name="PlayersAdvanceThroughFriendlyRanks(6,&quot;PRO&quot;)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks(6,&quot;PRO&quot;)" methodname="PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="2083985257" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000019" asserts="0">
+              <test-case id="1086" name="PlayersAdvanceThroughFriendlyRanks(6,&quot;PRO&quot;)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks(6,&quot;PRO&quot;)" methodname="PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="72919408" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000032" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1081" name="PlayersAdvanceThroughFriendlyRanks(9,&quot;SENIOR&quot;)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks(9,&quot;SENIOR&quot;)" methodname="PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="281315284" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.000015" asserts="0">
+              <test-case id="1087" name="PlayersAdvanceThroughFriendlyRanks(9,&quot;SENIOR&quot;)" fullname="SoftwareGuys.Tests.PartyUpgradeTests.PlayersAdvanceThroughFriendlyRanks(9,&quot;SENIOR&quot;)" methodname="PlayersAdvanceThroughFriendlyRanks" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1340719561" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000032" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
             </test-suite>
-            <test-case id="1085" name="SelectingAHatDisablesAllOtherHats" fullname="SoftwareGuys.Tests.PartyUpgradeTests.SelectingAHatDisablesAllOtherHats" methodname="SelectingAHatDisablesAllOtherHats" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="1242437100" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.019747" asserts="0">
+            <test-case id="1091" name="SelectingAHatDisablesAllOtherHats" fullname="SoftwareGuys.Tests.PartyUpgradeTests.SelectingAHatDisablesAllOtherHats" methodname="SelectingAHatDisablesAllOtherHats" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="2038937543" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.035725" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1089" name="TwelveEmotesValidateStateAndIndex" fullname="SoftwareGuys.Tests.PartyUpgradeTests.TwelveEmotesValidateStateAndIndex" methodname="TwelveEmotesValidateStateAndIndex" classname="SoftwareGuys.Tests.PartyUpgradeTests" runstate="Runnable" seed="965025050" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.000333" asserts="0">
               <properties>
                 <property name="retryIteration" value="0" />
                 <property name="repeatIteration" value="0" />
               </properties>
             </test-case>
           </test-suite>
-          <test-suite type="TestFixture" id="1090" name="SeparatedParkourTests" fullname="SoftwareGuys.Tests.SeparatedParkourTests" classname="SoftwareGuys.Tests.SeparatedParkourTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.021723" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <test-suite type="TestFixture" id="1096" name="SeparatedParkourTests" fullname="SoftwareGuys.Tests.SeparatedParkourTests" classname="SoftwareGuys.Tests.SeparatedParkourTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.052344" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
             <properties />
-            <test-suite type="ParameterizedMethod" id="1093" name="NewParkourHasOpenGapsAndDownloadedComputerGoal" fullname="SoftwareGuys.Tests.SeparatedParkourTests.NewParkourHasOpenGapsAndDownloadedComputerGoal" classname="SoftwareGuys.Tests.SeparatedParkourTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.018646" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <test-suite type="ParameterizedMethod" id="1099" name="NewParkourHasOpenGapsAndDancingFinishLine" fullname="SoftwareGuys.Tests.SeparatedParkourTests.NewParkourHasOpenGapsAndDancingFinishLine" classname="SoftwareGuys.Tests.SeparatedParkourTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.040594" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
               <properties />
-              <test-case id="1091" name="NewParkourHasOpenGapsAndDownloadedComputerGoal(1)" fullname="SoftwareGuys.Tests.SeparatedParkourTests.NewParkourHasOpenGapsAndDownloadedComputerGoal(1)" methodname="NewParkourHasOpenGapsAndDownloadedComputerGoal" classname="SoftwareGuys.Tests.SeparatedParkourTests" runstate="Runnable" seed="1488191853" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.011268" asserts="0">
+              <test-case id="1097" name="NewParkourHasOpenGapsAndDancingFinishLine(1)" fullname="SoftwareGuys.Tests.SeparatedParkourTests.NewParkourHasOpenGapsAndDancingFinishLine(1)" methodname="NewParkourHasOpenGapsAndDancingFinishLine" classname="SoftwareGuys.Tests.SeparatedParkourTests" runstate="Runnable" seed="884987443" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.025427" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />
                 </properties>
               </test-case>
-              <test-case id="1092" name="NewParkourHasOpenGapsAndDownloadedComputerGoal(2)" fullname="SoftwareGuys.Tests.SeparatedParkourTests.NewParkourHasOpenGapsAndDownloadedComputerGoal(2)" methodname="NewParkourHasOpenGapsAndDownloadedComputerGoal" classname="SoftwareGuys.Tests.SeparatedParkourTests" runstate="Runnable" seed="1424372303" result="Passed" start-time="2026-12-07 13:12:36Z" end-time="2026-12-07 13:12:36Z" duration="0.006131" asserts="0">
+              <test-case id="1098" name="NewParkourHasOpenGapsAndDancingFinishLine(2)" fullname="SoftwareGuys.Tests.SeparatedParkourTests.NewParkourHasOpenGapsAndDancingFinishLine(2)" methodname="NewParkourHasOpenGapsAndDancingFinishLine" classname="SoftwareGuys.Tests.SeparatedParkourTests" runstate="Runnable" seed="2077918782" result="Passed" start-time="2026-12-07 21:14:14Z" end-time="2026-12-07 21:14:14Z" duration="0.011374" asserts="0">
                 <properties>
                   <property name="retryIteration" value="0" />
                   <property name="repeatIteration" value="0" />

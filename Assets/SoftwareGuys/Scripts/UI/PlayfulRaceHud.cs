@@ -64,11 +64,11 @@ namespace SoftwareGuys
             double elapsed=NetworkTime.time-race.startTime;
             if(elapsed>=0&&(Input.GetKeyDown(KeyCode.Space)||Input.GetKeyDown(KeyCode.Return)))dismissed=true;
             controls.gameObject.SetActive(RaceHudPolicy.Controls(elapsed,dismissed));
-            timeLabel.text=GameRules.FormatTime(elapsed);
-            int place=player.place>0?player.place:1+race.Players.CountAhead(player);
+            timeLabel.text=GameRules.FormatTime(player.place>0?player.finishTime:elapsed);
+            int place=Mathf.Max(1,player.liveRank);
             placeLabel.text=place+" / "+race.Players.Length;rankLabel.text=GameRules.Rank(player.checkpoint);flagsLabel.text="BANDERAS "+(player.checkpoint+1)+" / "+CourseBuilder.Instance.Checkpoints.Count;
             progress.rectTransform.anchorMax=new Vector2(Mathf.Clamp01((player.checkpoint+1f)/Mathf.Max(1,CourseBuilder.Instance.Checkpoints.Count)),1);
-            stateLabel.text=player.dead?"¡TÚ PUEDES! OTRA VEZ…":player.place>0?"¡LO LOGRASTE!":"CAÍDAS  "+player.falls;
+            stateLabel.text=player.dead?"¡TÚ PUEDES! OTRA VEZ…":player.place>0?"¡BAILA! ESPERANDO A TODOS":"RONDA "+(race.level+1)+"/2 · CAÍDAS "+player.falls;
             int tick=Mathf.Max(0,(int)System.Math.Ceiling(-elapsed));if(tick!=lastTick){lastTick=tick;if(tick>0)GameAudio.Instance?.Effect(9);}
             countdownLabel.text=elapsed<0?tick.ToString():elapsed<.8?"¡YA!":"";
             bool visible=RaceHudPolicy.Tip(elapsed,PlayerPrefs.GetInt("bit",1)==1,player.dead)&&player.place==0;

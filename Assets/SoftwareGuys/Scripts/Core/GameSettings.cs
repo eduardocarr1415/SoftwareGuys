@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 
 namespace SoftwareGuys
 {
@@ -16,9 +16,9 @@ namespace SoftwareGuys
         [Header("Carrera")]
         [Range(2,4)] public int maxPlayers = 4;
         [Min(1)] public float countdown = 3;
-        [Min(.5f)] public float respawnDelay = 1.3f;
+        [HideInInspector] public float respawnDelay = 1.3f;
         [HideInInspector] public float raceLimit = 480; // Legacy serialized value; no longer limits races.
-        [Min(5)] public float finishGrace = 30;
+        [HideInInspector] public float finishGrace = 30;
         [Header("Cámara y educación")]
         [Range(2,12)] public float cameraDistance = 8.25f;
         [Min(5)] public float tipInterval = 38;

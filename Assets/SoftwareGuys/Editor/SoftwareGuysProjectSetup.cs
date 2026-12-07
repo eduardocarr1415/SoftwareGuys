@@ -269,6 +269,7 @@ namespace SoftwareGuys.Editor
             CloudFlightUpgrade.Upgrade();
             SeparatedParkourUpgrade.Upgrade();
             DistinctWorldUpgrade.Upgrade();
+            DistinctWorldUpgrade.UpgradeChampionship();
             BuildReport report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{Bootstrap},locationPathName="Builds/Windows/SoftwareGuys/SoftwareGuys.exe",target=BuildTarget.StandaloneWindows64,options=BuildOptions.Development});
             File.WriteAllText(".internal/build-result.txt",report.summary.result+"\n"+report.summary.totalSize+" bytes\n"+report.summary.totalTime);
             if(report.summary.result!=BuildResult.Succeeded)throw new Exception("Falló la compilación Windows.");

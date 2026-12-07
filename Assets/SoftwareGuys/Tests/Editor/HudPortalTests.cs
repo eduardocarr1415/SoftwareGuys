@@ -48,7 +48,7 @@ namespace SoftwareGuys.Tests
             Assert.NotNull(clouds.Find("DownloadedClouds_V6"));
             var sharks=root.GetComponentsInChildren<SharkPatrol>(true);Assert.AreEqual(level==1?12:0,sharks.Length);
             foreach(var shark in sharks){Assert.AreEqual(1.25f,shark.transform.position.y);Assert.GreaterOrEqual(shark.speed,4);foreach(var flag in root.GetComponentsInChildren<CourseTrigger>(true).Where(c=>c.kind==TriggerKind.Checkpoint))Assert.GreaterOrEqual(Mathf.Abs(shark.transform.position.z-flag.transform.position.z),8);Assert.NotNull(shark.GetComponent<ImpactHazard>());}
-            Assert.GreaterOrEqual(root.GetComponentsInChildren<MeshFilter>(true).Count(f=>AssetDatabase.GetAssetPath(f.sharedMesh).StartsWith("Assets/ThirdParty/Kenney/")),level==1?20:3);
+            Assert.GreaterOrEqual(root.GetComponentsInChildren<MeshFilter>(true).Count(f=>AssetDatabase.GetAssetPath(f.sharedMesh).StartsWith("Assets/ThirdParty/Kenney/")),level==1?20:0);
             Assert.AreEqual(0,root.GetComponentsInChildren<Transform>(true).Count(t=>t.name=="Downloaded_Saw_Trap"));
         }
         [Test]public void RealKenneySpritesAreImportedAndLicensed()

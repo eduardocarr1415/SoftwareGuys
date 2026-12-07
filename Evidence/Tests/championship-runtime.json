@@ -1,0 +1,78 @@
+{
+  "verified_utc": "2026-12-07T21:17:09.582499+00:00",
+  "editmode": {
+    "total": "79",
+    "passed": "79",
+    "failed": "0",
+    "result": "Passed"
+  },
+  "runtime": {
+    "host": {
+      "passes": 51,
+      "checks": [
+        "emote menu has twelve choices and five slots",
+        "ready roster",
+        "correct round 0",
+        "instant checkpoint respawn round 0",
+        "no frozen death pose 0",
+        "overtaking updates rank",
+        "counter-overtake updates rank",
+        "equipped Take the L resolves on server",
+        "emote animation 0 round 0",
+        "emote animation 1 round 0",
+        "emote animation 2 round 0",
+        "emote animation 3 round 0",
+        "emote animation 4 round 0",
+        "emote animation 5 round 0",
+        "emote animation 6 round 0",
+        "emote animation 7 round 0",
+        "emote animation 8 round 0",
+        "emote animation 9 round 0",
+        "emote animation 10 round 0",
+        "emote animation 11 round 0",
+        "finish trigger validates racer round 0 slot 0",
+        "first finisher waits for all racers without timeout",
+        "finish trigger validates racer round 0 slot 1",
+        "inter-round scoreboard preserves scores",
+        "correct round 1",
+        "instant checkpoint respawn round 1",
+        "no frozen death pose 1",
+        "overtaking updates rank",
+        "counter-overtake updates rank",
+        "equipped Take the L resolves on server",
+        "emote animation 0 round 1",
+        "emote animation 1 round 1",
+        "emote animation 2 round 1",
+        "emote animation 3 round 1",
+        "emote animation 4 round 1",
+        "emote animation 5 round 1",
+        "emote animation 6 round 1",
+        "emote animation 7 round 1",
+        "emote animation 8 round 1",
+        "emote animation 9 round 1",
+        "emote animation 10 round 1",
+        "emote animation 11 round 1",
+        "six cyber patrols",
+        "virus actual collision launches player",
+        "robot actual collision launches player",
+        "finish trigger validates racer round 1 slot 1",
+        "first finisher waits for all racers without timeout",
+        "finish trigger validates racer round 1 slot 0",
+        "all racers reach final podium",
+        "podium follows combined points 0",
+        "podium follows combined points 1"
+      ]
+    },
+    "client": {
+      "passes": 2,
+      "checks": [
+        "client receives final two-round scores",
+        "client receives live ranks"
+      ]
+    }
+  },
+  "limits": [
+    "Host and client ran on one PC, not two physical computers.",
+    "Checkpoint registration in diagnostic bypasses full manual traversal."
+  ]
+}

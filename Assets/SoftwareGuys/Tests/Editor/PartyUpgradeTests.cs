@@ -13,10 +13,10 @@ namespace SoftwareGuys.Tests
         }
         [TestCase(-1,"NOVATO")][TestCase(3,"JUNIOR")][TestCase(6,"PRO")][TestCase(9,"SENIOR")]
         public void PlayersAdvanceThroughFriendlyRanks(int flag,string rank)=>Assert.AreEqual(rank,GameRules.Rank(flag));
-        [Test]public void FiveEmotesValidateStateAndIndex()
+        [Test]public void TwelveEmotesValidateStateAndIndex()
         {
-            Assert.IsFalse(GameRules.EmoteAllowed(-1,false,false,false,false));Assert.IsFalse(GameRules.EmoteAllowed(5,false,false,false,false));
-            for(int i=0;i<5;i++)Assert.IsTrue(GameRules.EmoteAllowed(i,false,false,false,false));
+            Assert.IsFalse(GameRules.EmoteAllowed(-1,false,false,false,false));Assert.IsFalse(GameRules.EmoteAllowed(12,false,false,false,false));
+            for(int i=0;i<12;i++)Assert.IsTrue(GameRules.EmoteAllowed(i,false,false,false,false));
             Assert.IsFalse(GameRules.EmoteAllowed(0,true,false,false,false));Assert.IsFalse(GameRules.EmoteAllowed(0,false,true,false,false));
             Assert.IsFalse(GameRules.EmoteAllowed(0,false,false,true,false));Assert.IsFalse(GameRules.EmoteAllowed(0,false,false,false,true));
         }

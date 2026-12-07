@@ -33,7 +33,7 @@ namespace SoftwareGuys
         void Update()
         {
             var race=NetworkRaceManager.Instance;
-            int track=race!=null && race.phase is RacePhase.Countdown or RacePhase.Racing?race.level:race!=null && race.phase==RacePhase.Lobby?2:-1;
+            int track=race!=null && race.phase is RacePhase.Countdown or RacePhase.Racing or RacePhase.RoundResults?race.level:race!=null && race.phase==RacePhase.Lobby?2:-1;
             if(track!=current){current=track;music.clip=track==0?dayMusic:track==1?nightMusic:track==2&&lobbyMusic!=null?lobbyMusic:menuMusic;music.Play();}
             if(music.clip!=null&&!music.isPlaying)music.Play();
             AudioListener.volume=PlayerPrefs.GetFloat("master",.7f);

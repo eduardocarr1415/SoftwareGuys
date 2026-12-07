@@ -1,81 +1,67 @@
-using System.Linq;
+﻿using System.Linq;
 using Mirror;
 using UnityEngine;
-
 namespace SoftwareGuys
 {
     public class NetworkRaceManager : NetworkBehaviour
     {
-        public static NetworkRaceManager Instance { get; private set; }
+        public static NetworkRaceManager Instance {get;private set;}
         [SyncVar] public RacePhase phase;
         [SyncVar] public int level;
-        [SyncVar] public double startTime;
-        [SyncVar] public double endTime;
-        [SyncVar] public string winner = "";
-        public PlayerNetworkController[] Players => FindObjectsByType<PlayerNetworkController>(FindObjectsSortMode.None);
-        public GameSettings Settings => SoftwareGuysNetworkManager.Instance.settings;
-        int nextPlace;
-        void Awake() => Instance = this;
-        void OnDestroy() { if (Instance == this) Instance = null; }
-
-        public bool CanStart => phase == RacePhase.Lobby && Players.Length >= (SoftwareGuysNetworkManager.Instance.practice ? 1 : 2) && Players.All(p => p.ready && p.displayName.Length > 0);
-
-        [Server]
-        public void SelectLevel(int value) { if (phase == RacePhase.Lobby && value >= 0 && value < 2) level = value; }
-
-        [Server]
-        public void StartRace()
+        [SyncVar] public double startTime,endTime;
+        [SyncVar] public string winner="";
+        public PlayerNetworkController[] Players=>FindObjectsByType<PlayerNetworkController>(FindObjectsSortMode.None);
+        public GameSettings Settings=>SoftwareGuysNetworkManager.Instance.settings;
+        int nextPlace;double nextRanking;
+        void Awake()=>Instance=this;
+        void OnDestroy(){if(Instance==this)Instance=null;}
+        public bool CanStart=>phase==RacePhase.Lobby&&Players.Length>=(SoftwareGuysNetworkManager.Instance.practice?1:2)&&Players.All(p=>p.ready&&p.displayName.Length>0);
+        [Server] public void SelectLevel(int value){ /* Championship always begins in daylight. */ }
+        [Server] public void StartRace()
+        {if(!CanStart)return;foreach(var p in Players)p.ResetTournament();BeginRound(0);}
+        [Server] void BeginRound(int index)
         {
-            if (!CanStart) return;
-            nextPlace = 0; winner = "";
-            startTime = NetworkTime.time + Settings.countdown;
-            endTime = 0; // No deadline before the first valid winner.
-            phase = RacePhase.Countdown;
-            CourseBuilder.Instance.Show(level, true);
-            int index = 0;
-            foreach (var p in Players.OrderBy(p => p.slot)) p.ResetRace(CourseBuilder.Instance.StartPosition(index++));
-            Debug.Log($"[SoftwareGuys] Cuenta regresiva: {Players.Length} participantes, mapa {level}.");
+            level=index;nextPlace=0;winner="";endTime=0;
+            CourseBuilder.Instance.Show(level,true);
+            startTime=NetworkTime.time+Settings.countdown;phase=RacePhase.Countdown;
+            foreach(var p in Players.OrderBy(p=>p.slot))p.ResetRace(CourseBuilder.Instance.StartPosition(p.slot));
+            UpdateRanks();Debug.Log("[Tournament] Countdown round "+(level+1));
         }
-
-        [ServerCallback]
-        void Update()
+        [ServerCallback] void Update()
         {
-            if (phase == RacePhase.Countdown && NetworkTime.time >= startTime) { phase = RacePhase.Racing; Debug.Log("[SoftwareGuys] Carrera iniciada."); }
-            if (phase == RacePhase.Racing && winner.Length > 0 && NetworkTime.time >= endTime) FinishRace();
+            if(phase==RacePhase.Countdown&&NetworkTime.time>=startTime)phase=RacePhase.Racing;
+            if(phase==RacePhase.RoundResults&&NetworkTime.time>=endTime)BeginRound(1);
+            if(phase==RacePhase.Racing&&NetworkTime.time>=nextRanking){nextRanking=NetworkTime.time+.1;UpdateRanks();}
         }
-
-        [Server]
-        public void RegisterFinish(PlayerNetworkController player)
+        [Server] public void UpdateRanks()
         {
-            if (phase != RacePhase.Racing || player.place > 0 || player.dead || player.checkpoint != CourseBuilder.Instance.Checkpoints.Count - 1) return;
-            player.place = ++nextPlace;
-            player.finishTime = NetworkTime.time - startTime;
-            if (nextPlace == 1) { winner = player.displayName; endTime = NetworkTime.time + Settings.finishGrace; }
-            player.RpcFeedback(4);
-            Debug.Log($"[SoftwareGuys] Llegada validada: {player.displayName}, puesto {player.place}.");
-            CheckAllFinished();
+            int rank=1;
+            foreach(var p in Players.OrderBy(p=>p.place>0?0:1).ThenBy(p=>p.place>0?p.place:0).ThenByDescending(p=>CourseBuilder.Instance.Progress(p)).ThenBy(p=>p.slot))p.liveRank=rank++;
         }
-
-        [Server]
-        public void CheckAllFinished()
-        { if (phase == RacePhase.Racing && nextPlace > 0 && Players.All(p => p.place > 0)) FinishRace(); }
-
-        [Server]
-        void FinishRace()
+        public PlayerNetworkController[] Standings()=>Players.OrderByDescending(p=>p.TotalScore).ThenBy(p=>p.TotalTime).ThenBy(p=>p.slot).ToArray();
+        [Server] public void RegisterFinish(PlayerNetworkController p)
         {
-            phase = RacePhase.Results;
-            int index = 0;
-            foreach (var p in Players.OrderBy(p=> p.place == 0 ? 99 : p.place))
-            { p.StopMotion(); p.Teleport(CourseBuilder.PodiumPosition(index++), Quaternion.Euler(0,180,0)); }
-            Debug.Log("[SoftwareGuys] Resultados publicados.");
+            if(phase!=RacePhase.Racing||p.place>0||p.dead||p.checkpoint!=CourseBuilder.Instance.Checkpoints.Count-1)return;
+            p.place=++nextPlace;p.finishTime=System.Math.Max(.001,NetworkTime.time-startTime);
+            if(level==0){p.roundOneTime=p.finishTime;p.roundOnePoints=TournamentRules.Points(p.finishTime);}
+            else{p.roundTwoTime=p.finishTime;p.roundTwoPoints=TournamentRules.Points(p.finishTime);}
+            p.completedRounds=level+1;p.StopMotion();
+            p.Teleport(CourseBuilder.Instance.FinishPosition+new Vector3((p.slot-1.5f)*2.2f,.08f,3),Quaternion.Euler(0,180,0));
+            p.RpcFeedback(4);UpdateRanks();CheckAllFinished();
         }
-
-        [Server]
-        public void ReturnToLobby()
+        [Server] public void CheckAllFinished()
         {
-            if (phase != RacePhase.Results) return;
-            phase = RacePhase.Lobby;
-            foreach(var p in Players) { p.ready = false; p.dead = false; p.place = 0; p.StopMotion(); p.Teleport(CourseBuilder.LobbyPosition(p.slot), Quaternion.Euler(0,180,0)); }
+            var players=Players;
+            if(phase!=RacePhase.Racing||players.Length==0||!players.All(p=>p.place>0))return;
+            if(level==0){endTime=NetworkTime.time+TournamentRules.ScoreboardSeconds;phase=RacePhase.RoundResults;Debug.Log("[Tournament] Day complete; all racers finished.");return;}
+            int rank=0;var order=Standings();winner=order[0].displayName;phase=RacePhase.Results;
+            foreach(var p in order){p.place=p.liveRank=rank+1;p.StopMotion();p.Teleport(CourseBuilder.PodiumPosition(rank++),Quaternion.Euler(0,180,0));}
+            Debug.Log("[Tournament] Final podium; two rounds complete.");
+        }
+        [Server] public void ReturnToLobby()
+        {
+            if(phase!=RacePhase.Results)return;phase=RacePhase.Lobby;level=0;
+            foreach(var p in Players){p.ready=false;p.ResetTournament();p.ResetRace(CourseBuilder.LobbyPosition(p.slot));p.Teleport(CourseBuilder.LobbyPosition(p.slot),Quaternion.Euler(0,180,0));}
         }
     }
 }

@@ -4,7 +4,7 @@ using UnityEngine;
 
 namespace SoftwareGuys
 {
-    public enum RacePhase : byte { Lobby, Countdown, Racing, Results }
+    public enum RacePhase : byte { Lobby, Countdown, Racing, RoundResults, Results }
 
     public static class GameRules
     {
@@ -18,7 +18,7 @@ namespace SoftwareGuys
         public static readonly string[] PaintNames={"Turquesa","Mandarina","Lima","Uva","Fresa","Rosa","Sol","Azul","Menta","Nieve","Chocolate","Noche"};
         public static readonly Color[] PaintColors={new Color(.03f,.78f,.9f),new Color(1,.43f,.08f),new Color(.5f,.88f,.12f),new Color(.57f,.27f,.9f),new Color(.95f,.14f,.25f),new Color(1,.42f,.72f),new Color(1,.8f,.08f),new Color(.12f,.4f,1),new Color(.22f,.92f,.65f),new Color(.92f,.96f,1),new Color(.45f,.23f,.12f),new Color(.12f,.15f,.25f)};
         public static readonly string[] PatternNames={"Liso","Rayas","Lunares","Dos colores"};
-        public static readonly string[] EmoteNames={"Saludo","Baile loco","Robot","Victoria","Aplausos"};
+        public static readonly string[] EmoteNames={"Saludo","Baile loco","Robot","Victoria","Aplausos","Take the L","Floss","Disco","Shuffle","Corazón","Electro","Break"};
         public static string Rank(int checkpoint)=>checkpoint<2?"NOVATO":checkpoint<5?"JUNIOR":checkpoint<8?"PRO":"SENIOR";
         public static bool EmoteAllowed(int value,bool dead,bool knocked,bool countdown,bool coolingDown)=>value>=0&&value<EmoteNames.Length&&!dead&&!knocked&&!countdown&&!coolingDown;
         public static bool ValidStyle(int color,int pattern)=>color>=0&&color<PaintColors.Length&&pattern>=0&&pattern<PatternNames.Length;

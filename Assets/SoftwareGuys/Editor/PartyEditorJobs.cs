@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.IO;
 using System.Linq;
 using UnityEditor;
@@ -20,7 +20,8 @@ namespace SoftwareGuys.Editor
             string job=File.ReadAllText(file).Trim();File.Delete(file);
             try
             {
-                if(job=="build")SoftwareGuysProjectSetup.BuildWindows();
+                if(job=="recompile"){UnityEditor.Compilation.CompilationPipeline.RequestScriptCompilation(UnityEditor.Compilation.RequestScriptCompilationOptions.CleanBuildCache);File.WriteAllText(file,"tests");}
+                else if(job=="build")SoftwareGuysProjectSetup.BuildWindows();
                 else if(job=="upgrade")PartyParkourUpgrade.Upgrade();
                 else if(job=="tests")
                 {

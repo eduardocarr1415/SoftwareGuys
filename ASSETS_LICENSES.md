@@ -1,4 +1,12 @@
-﻿## Computadora de victoria — Kenney Furniture Kit
+﻿## Versión actual: campeonato, virus, robots y emotes - 7 de diciembre de 2026
+
+Las metas actuales son arcos y líneas de llegada de geometría propia. Los modelos de computadora de Kenney permanecen importados como recursos históricos, pero no se instancian en los dos circuitos. Los virus, robots, indicadores de puesto de píxeles y los doce emotes se construyen con geometría y animación procedural propia. Take the L y Floss son interpretaciones de movimiento mediante código: no se importaron archivos de Fortnite.
+
+Las secciones siguientes conservan la procedencia de las importaciones realizadas durante el desarrollo; un recurso importado no implica que esté presente en el circuito actual.
+
+---
+
+## Computadora de victoria — Kenney Furniture Kit
 
 Fuente oficial: https://kenney.nl/assets/furniture-kit
 Licencia CC0. Se importaron los modelos computerScreen, computerKeyboard y computerMouse; el juego aplica materiales propios para el acabado del premio.

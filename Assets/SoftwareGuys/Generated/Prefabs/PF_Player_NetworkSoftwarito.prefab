@@ -297,6 +297,14 @@ MonoBehaviour:
   knockdownUntil: 0
   knockdownStarted: 0
   impactDirection: {x: 0, y: 0, z: 0}
+  liveRank: 1
+  roundOnePoints: 0
+  roundTwoPoints: 0
+  completedRounds: 0
+  totalFalls: 0
+  roundOneTime: 0
+  roundTwoTime: 0
+  equippedEmotes: 274960
 --- !u!114 &943861325760204554
 MonoBehaviour:
   m_ObjectHideFlags: 0
