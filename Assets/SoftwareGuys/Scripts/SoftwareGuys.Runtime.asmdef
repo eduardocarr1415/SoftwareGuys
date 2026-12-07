@@ -1,0 +1,1 @@
+{"name":"SoftwareGuys.Runtime","rootNamespace":"SoftwareGuys","references":["Mirror","Mirror.Components","Mirror.Transports","Unity.TextMeshPro","UnityEngine.UI"]}

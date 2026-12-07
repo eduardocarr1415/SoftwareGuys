@@ -1,0 +1,23 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+Builds/
+.internal/
+*.csproj
+*.sln
+*.slnx
+.vs/
+*.user
+*.pidb
+*.pdb
+*.mdb
+
+# Local diagnostics and editor caches
+Evidence/Tests/*.log
+Evidence/Tests/IntentosFallidos/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

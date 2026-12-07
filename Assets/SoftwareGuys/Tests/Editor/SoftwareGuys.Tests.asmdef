@@ -1,0 +1,17 @@
+{
+  "name": "SoftwareGuys.Tests",
+  "references": [
+    "SoftwareGuys.Runtime",
+    "SoftwareGuys.Editor",
+    "Mirror",
+    "Mirror.Components",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

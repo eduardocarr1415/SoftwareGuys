@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 242312d4ae3898847a2bceb090905808, type: 3}
+  m_Name: SO_EducationalTipDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::SoftwareGuys.EducationalTipDatabase
+  tips:
+  - "Unity: el motor que organiza los mundos, las f\xEDsicas y las reglas de esta
+    carrera."
+  - 'Mirror: conecta a los participantes y comparte el estado de la partida.'
+  - 'C#: el lenguaje con el que se programan mis movimientos.'
+  - '3D: este mundo tiene ancho, alto y profundidad.'
+  - '2D: un juego puede usar dos dimensiones para su recorrido.'
+  - "Cliente: tu computadora recibe el estado de la carrera y env\xEDa tus controles."
+  - "Servidor: comprueba las reglas y decide qui\xE9n cruz\xF3 primero."
+  - 'Latencia: el tiempo que tarda un mensaje en viajar por la red.'
+  - "Sincronizaci\xF3n: ayuda a que todos veamos el mismo estado de la carrera."
+  - "Rigidbody: permite que un objeto participe en la simulaci\xF3n f\xEDsica."
+  - 'Collider: define la forma que utiliza un objeto para detectar contactos.'
+  - 'Prefab: una plantilla reutilizable para crear objetos del juego.'
+  - 'GameObject: un objeto de Unity que puede contener distintos componentes.'
+  - "Componentes: cada uno a\xF1ade una capacidad concreta a un objeto."
+  - 'Script: instrucciones que definen el comportamiento de un componente.'
+  - "Animator: organiza los estados y las transiciones de animaci\xF3n."
+  - 'FPS: cuadros dibujados por segundo; la estabilidad mejora la experiencia.'
+  - "Material: describe c\xF3mo una superficie responde a la luz."
+  - 'Textura: una imagen que puede dar color o detalle a una superficie.'
+  - 'Renderizado: transforma la escena en la imagen que ves en pantalla.'
+  - "Gravedad: acelera los objetos hacia abajo durante la simulaci\xF3n."
+  - "Checkpoint: guarda un punto v\xE1lido al que regresar cuando te caes."
+  - "Multijugador: varias personas interact\xFAan en una misma partida."
+  - 'Objetos y clases: permiten organizar datos y comportamientos relacionados.'
+  - "Optimizaci\xF3n: reduce trabajo innecesario para aprovechar mejor la computadora."

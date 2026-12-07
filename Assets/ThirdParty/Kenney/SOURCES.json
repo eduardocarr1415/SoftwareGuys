@@ -1,0 +1,14 @@
+[
+  {
+    "source": "https://kenney.nl/assets/ui-pack",
+    "license": "CC0 1.0",
+    "sha256": "a8a14a234911eb648c062622915c93e79e94e97cb7f9f375a70f6617f1174318",
+    "archive_bytes": 1229750
+  },
+  {
+    "source": "https://kenney.nl/assets/platformer-kit",
+    "license": "CC0 1.0",
+    "sha256": "899605d237367688c6b42e41fff2206c0fb8d626163158294556353f7baa7c1b",
+    "archive_bytes": 4640135
+  }
+]
