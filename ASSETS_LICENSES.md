@@ -1,4 +1,10 @@
-﻿## Versión actual: campeonato, virus, robots y emotes - 7 de diciembre de 2026
+﻿## Ajuste de trampas y ambiente digital
+
+Los paneles alineados, las placas digitales, los rodillos bajos, los virus informáticos de píxeles y las animaciones de patrulla son creación propia. La pista nocturna CyberNight también es original. `Tools/GenerateCyberNight.py` la sintetiza con Python y NumPy a 96 BPM y exporta un bucle WAV de 80 segundos sin muestras externas. Sustituye a la antigua pista nocturna durante las carreras.
+
+---
+
+## Versión actual: campeonato, virus, robots y emotes - 7 de diciembre de 2026
 
 Las metas actuales son arcos y líneas de llegada de geometría propia. Los modelos de computadora de Kenney permanecen importados como recursos históricos, pero no se instancian en los dos circuitos. Los virus, robots, indicadores de puesto de píxeles y los doce emotes se construyen con geometría y animación procedural propia. Take the L y Floss son interpretaciones de movimiento mediante código: no se importaron archivos de Fortnite.
 

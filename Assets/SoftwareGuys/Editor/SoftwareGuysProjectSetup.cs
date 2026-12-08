@@ -270,6 +270,7 @@ namespace SoftwareGuys.Editor
             SeparatedParkourUpgrade.Upgrade();
             DistinctWorldUpgrade.Upgrade();
             DistinctWorldUpgrade.UpgradeChampionship();
+            DistinctWorldUpgrade.UpgradeFairCourses();
             BuildReport report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=new[]{Bootstrap},locationPathName="Builds/Windows/SoftwareGuys/SoftwareGuys.exe",target=BuildTarget.StandaloneWindows64,options=BuildOptions.Development});
             File.WriteAllText(".internal/build-result.txt",report.summary.result+"\n"+report.summary.totalSize+" bytes\n"+report.summary.totalTime);
             if(report.summary.result!=BuildResult.Succeeded)throw new Exception("Falló la compilación Windows.");
@@ -334,6 +335,7 @@ namespace SoftwareGuys.Editor
             if(opened)scene=EditorSceneManager.OpenScene(Bootstrap,OpenSceneMode.Additive);
             var audio=scene.GetRootGameObjects().SelectMany(g=>g.GetComponentsInChildren<GameAudio>(true)).First();
             if(audio.lobbyMusic==null)audio.lobbyMusic=AssetDatabase.LoadAssetAtPath<AudioClip>(Root+"Audio/Music/MUS_Lobby.wav");
+            audio.nightMusic=AssetDatabase.LoadAssetAtPath<AudioClip>(Root+"Audio/Music/MUS_CyberNight.wav");
             var previous=audio.effects;audio.effects=new AudioClip[19];
             for(int i=0;i<audio.effects.Length;i++)audio.effects[i]=previous!=null && i<previous.Length && previous[i]!=null?previous[i]:AssetDatabase.LoadAssetAtPath<AudioClip>(Root+"Audio/SoundEffects/SFX_"+i+".wav");
             EditorUtility.SetDirty(audio);EditorSceneManager.SaveScene(scene);

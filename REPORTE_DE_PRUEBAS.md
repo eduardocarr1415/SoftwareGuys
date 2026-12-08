@@ -1,4 +1,23 @@
-﻿## Campeonato de dos rondas - 7 de diciembre de 2026
+﻿## Trampas superables y ambiente informático - 7 de diciembre de 2026
+
+- EditMode: **85/85 aprobadas**. Resultado `Evidence/Tests/fair-course-editmode.xml`.
+- Día: se retiraron los paneles antiguos y se colocaron 44 trampas sobre plataformas concretas. Sus huellas quedan dentro de la base y fuera de las zonas de bandera. Los paneles dejan un paso lateral.
+- Noche: 41 placas digitales de pinchos, cuatro puertas laterales, cinco prensas, tres rodillos bajos y seis láseres. Cada trampa fija registra su plataforma de apoyo y un carril de paso. Se conservaron los tres descansos del puente y los ascensores.
+- Geometría: los tests comprueban que el carril no invade el volumen de la trampa, incluido el recorrido de sus pistones. También comprueban que los paneles no sobresalen ni flotan. Los rodillos tienen menos de una unidad de altura de impacto y menos de 3,2 unidades de ancho.
+- En juego: el personaje recorrió el carril lateral de una trampa en cada mapa sin golpe ni caída. Esto valida esas maniobras y no equivale a completar cada salto del circuito de principio a fin.
+- Enemigos: los tres virus usan una figura de malware hecha con píxeles. Los robots malos mueven brazos y piernas durante la patrulla. Los golpes reales de ambas clases mantienen el lanzamiento y derribo.
+- Puesto: número reducido al 48 % del tamaño visual anterior y sin la placa de fondo. El HUD conserva la clasificación sincronizada.
+- BIT: 64 mensajes distintos y cortos sin comas. Se midieron todos en la tarjeta real del HUD y caben. El catálogo incluye Mirror, KCP, programación, redes, arte y herramientas utilizadas. Se conserva el siguiente mensaje entre rondas y partidas.
+- Música: se verificó el cambio de CloudCode a **CyberNight**, nueva pista original de 80 segundos a 96 BPM. Reproducción activa y señal de audio no nula en ambos circuitos.
+- Se conserva el campeonato de dos rondas, sus puntos acumulados, la reaparición inmediata y los cinco emotes equipados. La prueba de red utiliza host y cliente locales; no reemplaza una sesión en dos equipos físicos.
+- Registro resumido: `Evidence/Tests/fair-course-runtime.json`. Diagnóstico final local: `fair-visual-host.log` y `fair-visual-client.log`.
+- Evidencias visuales: `Fair_Trap_Lane_{0,1}.png`, `Fair_Small_Transparent_Rank_{0,1}.png`, `Fair_BIT_Mirror.png` y las capturas actuales de los enemigos. Informe completo Word/PDF actualizado y revisado en sus ocho páginas.
+
+Las revisiones siguientes son históricas.
+
+---
+
+## Campeonato de dos rondas - 7 de diciembre de 2026
 
 - EditMode: **79/79 aprobadas**, incluidas las cinco comprobaciones nuevas de puntos, desempates, equipamiento de emotes, secuencia del puente y peligros nocturnos. Resultado: `Evidence/Tests/championship-editmode.xml`.
 - Reaparición: se comprueba en la misma llamada que vuelve a la bandera, sin estado de muerte, derribo ni espera de reaparición. No se bloquea el control por el filtro que evita contar dos veces la misma caída.

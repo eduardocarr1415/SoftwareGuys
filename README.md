@@ -6,16 +6,16 @@ Videojuego educativo de carreras y obstáculos para el proyecto escolar **GAMERF
 
 | Circuito | Recorrido y aspecto | Peligros |
 | --- | --- | --- |
-| **Isla Aventura** | Islas con árboles, colores cálidos, nubes y plataformas redondeadas; recorrido de 537 m. | Pinchos retráctiles, mazas de péndulo y tiburones voladores. Incluye 21 nuevas zonas de pinchos. |
-| **Fábrica Lunar** | Fábrica tecnológica nocturna, bloques cuadrados, circuitos de neón y ruta en zigzag de 618 m. | Diez puertas de pinchos, ocho prensas, cinco rodillos, nueve láseres, tres virus y tres robots que lanzan al tocar. Puente pulsante corregido y ascensores. |
+| **Isla Aventura** | Islas con árboles, colores cálidos, nubes y plataformas redondeadas; recorrido de 537 m. | 44 paneles de pinchos apoyados en sus plataformas con una franja para esquivarlos. Mazas de péndulo y tiburones voladores. |
+| **Fábrica Lunar** | Fábrica tecnológica nocturna, bloques cuadrados, circuitos de neón y ruta en zigzag de 618 m. | 41 placas digitales de pinchos, cuatro puertas, cinco prensas, tres rodillos bajos y seis láseres. Tres virus informáticos de píxeles y tres robots con brazos y piernas animados. Cada trampa fija deja un carril lateral. |
 
 Cada circuito conserva diez banderas y termina en una **línea de meta**. El campeonato empieza de día y continúa de noche: cada ronda espera a todos los participantes conectados. Quienes llegan bailan en la meta. La tabla intermedia permanece nueve segundos y luego comienza la segunda ronda.
 
 Los puntos de cada ronda son `max(1, round(100000 / max(1, segundos)))`; se suman las dos rondas. Gana el mayor total, con desempate por menor tiempo acumulado y después por orden de entrada. El **podio final** aparece cuando todos terminan la noche. No hay límite de carrera ni cierre a los 30 segundos del primero.
 
-Al caer, el personaje **regresa al checkpoint inmediatamente**, limpia el derribo y recupera el control sin esperar la animación de muerte. Un número de píxeles sobre cada cabeza muestra el puesto actual y cambia al adelantar; usa la misma clasificación que el HUD.
+Al caer, el personaje **regresa al checkpoint inmediatamente**, limpia el derribo y recupera el control sin esperar la animación de muerte. Un número pequeño de píxeles sin placa de fondo sobre cada cabeza muestra el puesto actual y cambia al adelantar; usa la misma clasificación que el HUD.
 
-El personaje se redujo un **15 %**, con accesorios y colisión a la misma escala. Hay música original durante las partidas, con una pista distinta para cada mundo. BIT muestra 40 explicaciones cortas, durante diez segundos cada una, dentro de la partida; el saludo aparece una sola vez. No hay taller ni menú de lecciones.
+El personaje se redujo un **15 %**, con accesorios y colisión a la misma escala. Hay música original durante las partidas. El día usa CloudCode y la noche usa CyberNight con sintetizadores y un pulso de 96 BPM. BIT muestra 64 explicaciones cortas, durante diez segundos cada una, dentro de la partida; el saludo aparece una vez al comenzar el día. Los textos no usan comas y la lectura continúa entre rondas y partidas. No hay taller ni menú de lecciones.
 
 ## Abrir el proyecto
 
@@ -81,3 +81,9 @@ En una compilación de desarrollo, `--sg-tournament --role host --players 2 --po
 ![Podio final](Evidence/Championship_Final_Podium.png)
 
 ![Selección de emotes](Evidence/Championship_Emote_Menu.png)
+
+### Trampas con paso libre
+
+![Ruta junto al rodillo bajo](Evidence/Fair_Trap_Lane_1.png)
+
+![BIT explica Mirror](Evidence/Fair_BIT_Mirror.png)

@@ -83,9 +83,9 @@ namespace SoftwareGuys.Editor
         static void SaveMeshes(GameObject root)
         {
             foreach(var f in root.GetComponentsInChildren<MeshFilter>(true))
-            {if(f.sharedMesh==null||AssetDatabase.Contains(f.sharedMesh))continue;string path=Store+f.sharedMesh.name+".asset";var m=AssetDatabase.LoadAssetAtPath<Mesh>(path);if(m==null){AssetDatabase.CreateAsset(f.sharedMesh,path);m=f.sharedMesh;}f.sharedMesh=m;}
+            {if(f.sharedMesh==null||AssetDatabase.Contains(f.sharedMesh))continue;string path=Store+f.sharedMesh.name+".asset";var m=AssetDatabase.LoadAssetAtPath<Mesh>(path);if(m==null){m=Object.Instantiate(f.sharedMesh);m.name=f.sharedMesh.name;m.hideFlags=HideFlags.None;AssetDatabase.CreateAsset(m,path);}f.sharedMesh=m;}
             foreach(var r in root.GetComponentsInChildren<Renderer>(true))
-            {var mats=r.sharedMaterials;for(int i=0;i<mats.Length;i++){var m=mats[i];if(m==null||AssetDatabase.Contains(m))continue;string path=Store+m.name+".mat";var stored=AssetDatabase.LoadAssetAtPath<Material>(path);if(stored==null){AssetDatabase.CreateAsset(m,path);stored=m;}mats[i]=stored;}r.sharedMaterials=mats;}
+            {var mats=r.sharedMaterials;for(int i=0;i<mats.Length;i++){var m=mats[i];if(m==null||AssetDatabase.Contains(m))continue;string path=Store+m.name+".mat";var stored=AssetDatabase.LoadAssetAtPath<Material>(path);if(stored==null){stored=Object.Instantiate(m);stored.name=m.name;stored.hideFlags=HideFlags.None;AssetDatabase.CreateAsset(stored,path);}mats[i]=stored;}r.sharedMaterials=mats;}
         }
         static void UpgradeDay()
         {

@@ -30,7 +30,7 @@ namespace SoftwareGuys.Tests
         }
         [Test]public void RaceMusicTracksAreDifferentAndLongEnoughToLoop()
         {
-            var day=AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/SoftwareGuys/Audio/Music/MUS_CloudCode.wav");var night=AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/SoftwareGuys/Audio/Music/MUS_NeonWater.wav");
+            var day=AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/SoftwareGuys/Audio/Music/MUS_CloudCode.wav");var night=AssetDatabase.LoadAssetAtPath<AudioClip>("Assets/SoftwareGuys/Audio/Music/MUS_CyberNight.wav");
             Assert.NotNull(day);Assert.NotNull(night);Assert.AreNotSame(day,night);Assert.Greater(day.length,50);Assert.Greater(night.length,60);
         }
     }

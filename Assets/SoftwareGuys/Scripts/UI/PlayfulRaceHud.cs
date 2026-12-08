@@ -10,7 +10,7 @@ namespace SoftwareGuys
         TMP_Text timeLabel,placeLabel,flagsLabel,rankLabel,stateLabel,countdownLabel,tipLabel,guideTitle;
         Image progress;
         CanvasGroup guideFade;
-        bool dismissed;int lastTick=-1,lastTip=-1;
+        bool dismissed;int lastTick=-1,lastTip=-1,lessonCursor;
         static readonly Color Ink=new Color(.12f,.17f,.35f);
         public bool ControlsVisible=>controls!=null&&controls.gameObject.activeSelf;
         public bool GuideVisible=>guide!=null&&guide.gameObject.activeSelf;
@@ -27,7 +27,7 @@ namespace SoftwareGuys
         }
         public void Setup(GameObject robotPrefab)
         {
-            root=(RectTransform)transform;
+            root=(RectTransform)transform;lessonCursor=PlayerPrefs.GetInt("bitLessonCursor",0);
             var race=NetworkRaceManager.Instance;
             var map=Tile(root,"MapBadge",new Vector2(.025f,.91f),new Vector2(.245f,.982f),"Blue");
             Text(map.transform,"MapName",new Vector2(.04f,.12f),new Vector2(.96f,.94f),race==null?"AVENTURA":GameRules.LevelNames[race.level],22,Color.white);
@@ -51,7 +51,7 @@ namespace SoftwareGuys
                 Text(controls,"Action_"+i,new Vector2(x,.12f),new Vector2(x+.20f,.34f),words[i],17);
             }
             Text(controls,"Help",new Vector2(.03f,.025f),new Vector2(.97f,.15f),"ESC: pausa · Estos controles se ocultan al comenzar",12,new Color(.35f,.43f,.6f));
-            guide=Rect(root,"OccasionalBIT",new Vector2(.02f,.035f),new Vector2(.34f,.17f));guideFade=guide.gameObject.AddComponent<CanvasGroup>();guideFade.blocksRaycasts=false;guideFade.interactable=false;
+            guide=Rect(root,"OccasionalBIT",new Vector2(.02f,.035f),new Vector2(.39f,.17f));guideFade=guide.gameObject.AddComponent<CanvasGroup>();guideFade.blocksRaycasts=false;guideFade.interactable=false;
             var bubble=Tile(guide,"HappySpeechBubble",new Vector2(.20f,.08f),new Vector2(1,.92f));
             guideTitle=Text(bubble.transform,"GuideName",new Vector2(.065f,.67f),new Vector2(.95f,.94f),BitLessons.Greeting,13,new Color(.04f,.55f,.65f));
             tipLabel=Text(bubble.transform,"GuideText",new Vector2(.07f,.14f),new Vector2(.94f,.70f),"",15);tipLabel.fontStyle=FontStyles.Normal;
@@ -76,9 +76,10 @@ namespace SoftwareGuys
             if(visible)
             {
                 int number=(int)((elapsed-RaceHudPolicy.FirstTip)/RaceHudPolicy.TipPeriod);
-                guideTitle.text=BitLessons.Heading(number);
-                tipLabel.text=BitLessons.At(number).Text;
-                if(number!=lastTip){lastTip=number;GameAudio.Instance?.Effect(10);}
+                int lesson=(lessonCursor+number)%BitLessons.All.Length;
+                guideTitle.text=race.level==0&&number==0?BitLessons.Greeting:"BIT · "+BitLessons.At(lesson).Title.ToUpperInvariant();
+                tipLabel.text=BitLessons.At(lesson).Text;
+                if(number!=lastTip){lastTip=number;PlayerPrefs.SetInt("bitLessonCursor",(lesson+1)%BitLessons.All.Length);PlayerPrefs.Save();GameAudio.Instance?.Effect(10);}
                 float phase=(float)((elapsed-RaceHudPolicy.FirstTip)%RaceHudPolicy.TipPeriod);
                 guideFade.alpha=Mathf.Min(Mathf.Clamp01(phase*4),Mathf.Clamp01((RaceHudPolicy.TipDuration-phase)*4));
             }

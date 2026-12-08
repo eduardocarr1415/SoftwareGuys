@@ -1,0 +1,91 @@
+{
+  "verified_utc": "2026-12-08T01:41:20.324356+00:00",
+  "editmode": {
+    "total": "85",
+    "passed": "85",
+    "failed": "0",
+    "result": "Passed"
+  },
+  "runtime": {
+    "host": {
+      "passes": 63,
+      "checks": [
+        "emote menu has twelve choices and five slots",
+        "ready roster",
+        "correct round 0",
+        "instant checkpoint respawn round 0",
+        "no frozen death pose 0",
+        "overtaking updates rank",
+        "counter-overtake updates rank",
+        "equipped Take the L resolves on server",
+        "emote animation 0 round 0",
+        "emote animation 1 round 0",
+        "emote animation 2 round 0",
+        "emote animation 3 round 0",
+        "emote animation 4 round 0",
+        "emote animation 5 round 0",
+        "emote animation 6 round 0",
+        "emote animation 7 round 0",
+        "emote animation 8 round 0",
+        "emote animation 9 round 0",
+        "emote animation 10 round 0",
+        "emote animation 11 round 0",
+        "many supported traps round 0",
+        "small rank without background",
+        "real movement passes clear trap lane round 0",
+        "correct ambient music round 0",
+        "music produces nonzero audio round 0",
+        "all 64 natural BIT tips fit the game card",
+        "finish trigger validates racer round 0 slot 0",
+        "first finisher waits for all racers without timeout",
+        "finish trigger validates racer round 0 slot 1",
+        "inter-round scoreboard preserves scores",
+        "correct round 1",
+        "instant checkpoint respawn round 1",
+        "no frozen death pose 1",
+        "overtaking updates rank",
+        "counter-overtake updates rank",
+        "equipped Take the L resolves on server",
+        "emote animation 0 round 1",
+        "emote animation 1 round 1",
+        "emote animation 2 round 1",
+        "emote animation 3 round 1",
+        "emote animation 4 round 1",
+        "emote animation 5 round 1",
+        "emote animation 6 round 1",
+        "emote animation 7 round 1",
+        "emote animation 8 round 1",
+        "emote animation 9 round 1",
+        "emote animation 10 round 1",
+        "emote animation 11 round 1",
+        "many supported traps round 1",
+        "small rank without background",
+        "real movement passes clear trap lane round 1",
+        "correct ambient music round 1",
+        "music produces nonzero audio round 1",
+        "bad robot arms animate in play",
+        "six cyber patrols",
+        "virus actual collision launches player",
+        "robot actual collision launches player",
+        "finish trigger validates racer round 1 slot 1",
+        "first finisher waits for all racers without timeout",
+        "finish trigger validates racer round 1 slot 0",
+        "all racers reach final podium",
+        "podium follows combined points 0",
+        "podium follows combined points 1"
+      ]
+    },
+    "client": {
+      "passes": 2,
+      "checks": [
+        "client receives final two-round scores",
+        "client receives live ranks"
+      ]
+    }
+  },
+  "limits": [
+    "Host and client ran on one PC.",
+    "One sample side lane was traversed physically in each world.",
+    "Checkpoint registration bypassed full manual traversal for tournament checks."
+  ]
+}

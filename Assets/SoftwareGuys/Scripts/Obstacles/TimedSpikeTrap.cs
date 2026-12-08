@@ -1,4 +1,4 @@
-using Mirror;
+﻿using Mirror;
 using UnityEngine;
 
 namespace SoftwareGuys
@@ -26,7 +26,7 @@ namespace SoftwareGuys
             bool preparing=phase>=cycle-active-warning;
             float height=Dangerous?Mathf.Clamp01((phase-(cycle-active))/.13f):0;
             if(spikes!=null)spikes.localScale=new Vector3(1,Mathf.Max(.025f,height),1);
-            if(dangerZone!=null)dangerZone.enabled=Dangerous;
+            if(dangerZone!=null)dangerZone.enabled=Dangerous&&height>.25f;
             if(warningPanel!=null)
             {
                 Color color=Dangerous?new Color(1,.19f,.16f):preparing?Color.Lerp(new Color(.3f,.15f,.05f),new Color(1,.65f,.1f),Mathf.PingPong(phase*7,1)):new Color(.12f,.24f,.29f);

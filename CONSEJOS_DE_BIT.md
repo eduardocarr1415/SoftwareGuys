@@ -1,8 +1,6 @@
-﻿# Consejos educativos de BIT durante la partida
+﻿# Consejos de BIT durante la partida
 
-Referencia del contenido que aparece automáticamente en el recuadro de BIT mientras los niños juegan. Son 40 explicaciones cortas sobre cómo se construyó Software Guys. Cada mensaje dura 10 segundos; el intervalo es de 38 segundos. El saludo aparece una sola vez en el encabezado inicial. Los encabezados siguientes muestran el tema.
-
-Los ejemplos y actividades de este archivo sirven de apoyo para docentes y para revisar la investigación. En el juego, las explicaciones se leen durante la carrera.
+64 explicaciones cortas sin comas en el texto del juego. Se leen durante diez segundos cada 38 segundos. El juego recuerda la siguiente explicación para continuar entre rondas y partidas. El saludo aparece solo al empezar la ronda de día.
 
 ## Fuentes consultadas
 
@@ -21,405 +19,389 @@ Los ejemplos y actividades de este archivo sirven de apoyo para docentes y para 
 
 Consulta: 6 de diciembre de 2026. Se revisó que el proyecto usa Unity/C#, modelos generados por código, modelos importados, texturas descargadas, animación de partes por código, físicas y Mirror. No se afirma que los personajes se modelaron en Blender ni que sus movimientos provengan de otro videojuego.
 
-## Las 40 lecciones
+
+## Mensajes actuales
 
 ### 1. Unity
 
-Unity es nuestro taller digital: reúne personajes, reglas, sonidos y escenarios en un juego.
+Unity es el taller digital donde juntamos todo para crear este juego.
 
-**En este juego:** Usamos Unity para juntar al Softwarito, las plataformas, los botones y los sonidos.
+Fuente: unity
 
-**Pruébalo:** Busca algo que se vea, algo que se mueva y algo que suene.
+### 2. Mundo 3D
 
-Base conceptual: [Unity: objetos y componentes](https://docs.unity.com/en-us/engine/6000.3/manual/working-with-gameobjects/game-objects).
+3D quiere decir ancho y alto y profundidad. Por eso puedes mirar al robot desde todos los lados.
 
-### 2. ¿Qué es 3D?
+Fuente: 3d
 
-3D significa ancho, alto y profundidad. ¡Por eso puedes rodear a tu Softwarito con la cámara!
+### 3. Mirror
 
-**En este juego:** El personaje y las islas tienen volumen. Puedes verlos desde distintos lados, como una maqueta.
+Mirror ayuda a que tu computadora y la de tu amigo compartan la misma carrera.
 
-**Pruébalo:** Mueve el ratón y observa al personaje desde un costado.
+Fuente: mirror
 
-Base conceptual: [Unity: proyectos 2D y 3D](https://docs.unity.com/en-us/engine/6000.3/manual/get-started/first-time-user/2dor3d).
+### 4. C#
 
-### 3. Modelo 3D
+Escribimos las reglas con C#. Es el lenguaje que usamos para decirle al robot cómo moverse.
 
-Un modelo 3D es una figura digital. El Softwarito tiene cabeza, brazos y piernas hechos con formas.
+Fuente: csharp
 
-**En este juego:** Creamos las formas del robot y las unimos. Su cuerpo es el dibujo con volumen que ves en pantalla.
+### 5. El árbitro
 
-**Pruébalo:** Encuentra tres partes que forman el cuerpo del robot.
+La computadora que crea la sala hace de árbitro. Revisa las banderas y los puntos de todos.
 
-Base conceptual: [Unity: mallas](https://docs.unity.com/en-us/engine/6000.3/manual/assets-and-media/asset-types/mesh/components-reference/class).
+Fuente: mirror
 
-### 4. Malla
+### 6. Modelos 3D
 
-Una malla es una red de puntitos y triángulos que da forma a un modelo 3D.
+Un modelo 3D es una figura hecha en la computadora. Nuestro robot se forma con varias piezas.
 
-**En este juego:** Las superficies del robot y de las islas están hechas con triángulos unidos, como piezas de una figura.
+Fuente: mesh
 
-**Pruébalo:** Imagina cómo formarías una isla usando piezas de papel.
+### 7. Gravedad
 
-Base conceptual: [Unity: mallas](https://docs.unity.com/en-us/engine/6000.3/manual/assets-and-media/asset-types/mesh/components-reference/class).
+La gravedad tira del robot hacia abajo. Por eso vuelve al suelo después de saltar.
 
-### 5. Textura
+Fuente: physics
 
-Una textura es una imagen que viste una superficie, como un estampado sobre una camiseta.
+### 8. Colisiones
 
-**En este juego:** Los modelos descargados usan imágenes para añadir detalles. Las nubes también usan imágenes.
+Los dibujos no sostienen tus pies. Usamos formas invisibles que detectan el suelo y los golpes.
 
-**Pruébalo:** Compara la superficie de un árbol con la de una plataforma.
+Fuente: physics
 
-Base conceptual: [Unity: texturas y materiales](https://docs.unity.com/en-us/engine/6000.3/manual/materials-and-shaders/textures/textures-getting-started/textures).
+### 9. Prefabs
 
-### 6. Material
+Un prefab es como un molde. Guardamos al robot una vez y lo usamos para crear más jugadores.
 
-Un material decide cómo se ve una superficie: su color, su brillo y cómo responde a la luz.
+Fuente: prefab
 
-**En este juego:** Configuramos materiales para que el traje, los árboles y las plataformas tengan distintos aspectos.
+### 10. Animación
 
-**Pruébalo:** Elige otro color de traje y observa qué cambia.
+Movemos los brazos y las piernas un poquito en cada imagen. Así el robot parece caminar.
 
-Base conceptual: [Unity: texturas y materiales](https://docs.unity.com/en-us/engine/6000.3/manual/materials-and-shaders/textures/textures-getting-started/textures).
+Fuente: animation
 
-### 7. Programación
+### 11. Tu puesto
 
-Usamos C#, un lenguaje para escribir las instrucciones que siguen los personajes y las trampas.
+El juego compara el avance de todos. Si adelantas a un amigo cambia el número de tu cabeza.
 
-**En este juego:** Escribimos instrucciones para correr, saltar, cambiar de ropa y comprobar quién llega primero.
+Fuente: project
 
-**Pruébalo:** Di en voz alta tres instrucciones para dar un salto.
+### 12. Banderas
 
-Base conceptual: [Microsoft Learn: C#](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview).
+Cada bandera recuerda hasta dónde llegaste. Si caes el juego te devuelve a ese lugar.
 
-### 8. Variables
+Fuente: project
 
-Una variable guarda un dato que puede cambiar, como una cajita para contar tus caídas.
+### 13. Mallas
 
-**En este juego:** El juego guarda cuántas banderas tocaste, cuántas veces caíste y qué color elegiste.
+Una malla tiene puntos unidos por triángulos. Es la estructura que da forma a un objeto 3D.
 
-**Pruébalo:** Toca una bandera y mira qué número cambia en la pantalla.
+Fuente: mesh
 
-Base conceptual: [Microsoft Learn: C#](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview).
+### 14. Texturas
 
-### 9. Condiciones
+Una textura es una imagen que viste un objeto. Se parece al dibujo de una camiseta.
 
-Una condición es una regla con un «si». Si estás en el suelo, el juego te permite saltar.
+Fuente: texture
 
-**En este juego:** El código comprueba el suelo y otras reglas antes de aceptar un salto o una llegada.
+### 15. Materiales
 
-**Pruébalo:** Prueba un salto desde el suelo y observa cuándo vuelves a apoyarte.
+Un material dice cómo luce una superficie. Puede hacer que parezca brillante o de metal.
 
-Base: código y comportamiento comprobado del proyecto.
+Fuente: texture
 
-### 10. Funciones
+### 16. Variables
 
-Una función reúne pasos para hacer una tarea, como una pequeña receta dentro del programa.
+Una variable guarda algo que puede cambiar. La usamos para contar tus banderas y tus puntos.
 
-**En este juego:** Tenemos una función que guarda una bandera y otra que devuelve al personaje al recorrido.
+Fuente: csharp
 
-**Pruébalo:** Explica los pasos de volver a la última bandera.
+### 17. Condiciones
 
-Base conceptual: [Microsoft Learn: C#](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/overview).
+El código puede preguntar si estás en el suelo. Solo entonces te deja empezar otro salto.
 
-### 11. Controles
+Fuente: csharp
 
-El teclado y el ratón envían señales. Nuestro código las convierte en movimiento y saltos.
+### 18. Funciones
 
-**En este juego:** Leemos WASD, Espacio y el ratón para decidir hacia dónde moverte y mirar.
+Una función junta los pasos de una tarea. Tenemos una que te devuelve a tu última bandera.
 
-**Pruébalo:** Pulsa una sola dirección y observa qué hace el personaje.
+Fuente: csharp
 
-Base: código y comportamiento comprobado del proyecto.
+### 19. Teclado
 
-### 12. Gravedad
+Las teclas mandan señales. Nuestro programa las convierte en pasos y saltos.
 
-La gravedad del juego tira del personaje hacia abajo. Por eso vuelves al suelo después de saltar.
+Fuente: project
 
-**En este juego:** Programamos una gravedad para que los saltos suban y bajen. Es una simulación que podemos ajustar.
+### 20. Ratón
 
-**Pruébalo:** Salta desde un lugar seguro y observa la subida y la bajada.
+El ratón mueve la mirada. Girar la cámara te ayuda a descubrir por dónde pasar.
 
-Base conceptual: [Unity: movimiento y física](https://docs.unity.com/en-us/engine/6000.3/manual/physics-section/physics-overview/rigidbody/class-rigidbody).
+Fuente: project
 
-### 13. Colisiones
+### 21. Cámara
 
-Una colisión detecta un choque. Las plataformas tienen formas invisibles para sostener tus pies.
+La cámara es un ojo dentro del juego. La nuestra sigue al Softwarito desde atrás.
 
-**En este juego:** Además del modelo visible, usamos una forma de colisión para que el personaje no atraviese el suelo.
+Fuente: unity
 
-**Pruébalo:** Camina por una plataforma y observa dónde termina su borde.
+### 22. Luces
 
-Base conceptual: [Unity: movimiento y física](https://docs.unity.com/en-us/engine/6000.3/manual/physics-section/physics-overview/rigidbody/class-rigidbody).
+Las luces del juego ayudan a ver las formas. En la noche usamos bordes de neón para guiarte.
 
-### 14. Zonas invisibles
+Fuente: unity
 
-Una zona invisible puede detectar que entraste, sin funcionar como una pared que te detiene.
+### 23. Sombras
 
-**En este juego:** Las banderas usan estas zonas para saber que llegaste y guardar tu avance.
+La sombra te ayuda a calcular dónde caerás. Mira cómo se separa de tus pies cuando saltas.
 
-**Pruébalo:** Cruza una bandera y comprueba que puedes seguir caminando.
+Fuente: unity
 
-Base: código y comportamiento comprobado del proyecto.
+### 24. Escala
 
-### 15. Fuerzas
+La escala cambia el tamaño de las cosas. La usamos para que tu gorra le quede bien al robot.
 
-Una fuerza puede cambiar tu movimiento. Los tiburones dan un impulso que te lanza al chocar.
+Fuente: project
 
-**En este juego:** Al tocar un tiburón, el código aplica un impulso lateral y hacia arriba para derribar al personaje.
+### 25. Giros
 
-**Pruébalo:** Desde un lugar seguro, mira en qué dirección cruza un tiburón.
+La rotación hace girar un objeto. Así el robot puede mirar hacia donde corre.
 
-Base conceptual: [Unity: movimiento y física](https://docs.unity.com/en-us/engine/6000.3/manual/physics-section/physics-overview/rigidbody/class-rigidbody).
+Fuente: project
 
-### 16. Animación
+### 26. Posición
 
-Animar es cambiar una figura con el tiempo para que parezca moverse. ¡Así camina el Softwarito!
+Cada objeto tiene un lugar en el mundo. Guardamos ese lugar con tres números.
 
-**En este juego:** El código mueve y gira las partes del robot mientras corres, saltas o bailas.
+Fuente: 3d
 
-**Pruébalo:** Mira los brazos y las piernas cuando empiezas a correr.
+### 27. Fuerzas
 
-Base conceptual: [Unity: animación](https://docs.unity.com/en-us/engine/6000.3/manual/animation-section/animation-mecanim/animation-overview).
+Un golpe cambia tu movimiento. Por eso un tiburón puede lanzarte fuera del camino.
 
-### 17. Poses
+Fuente: physics
 
-Una pose es una posición del cuerpo. Varias poses cambiando poco a poco pueden formar un baile.
+### 28. Motores de juego
 
-**En este juego:** Combinamos posiciones y giros de las partes del robot para crear sus gestos.
+Un motor como Unity trae herramientas listas. Así podemos concentrarnos en crear la aventura.
 
-**Pruébalo:** Pulsa 1 y observa cómo cambia la posición del brazo al saludar.
+Fuente: unity
 
-Base: código y comportamiento comprobado del proyecto.
+### 29. Componentes
 
-### 18. Cambios suaves
+Un objeto puede tener varias tareas. Cada componente le añade una como sonar o detectar choques.
 
-Una transición une dos movimientos poco a poco, para que caminar y saltar no cambien de golpe.
+Fuente: unity
 
-**En este juego:** Suavizamos posiciones y giros al pasar de estar quieto a correr, saltar o recuperarte de un golpe.
+### 30. Escenas
 
-**Pruébalo:** Camina, detente y observa cómo se acomoda el cuerpo.
+Una escena organiza los objetos del juego. La de inicio prepara el menú y los demás sistemas.
 
-Base: código y comportamiento comprobado del proyecto.
+Fuente: unity
 
-### 19. Escenario
+### 31. Conectar equipos
 
-Una escena de Unity organiza objetos del juego, como el escenario de una obra de teatro.
+Cada computadora manda noticias de su jugador. Mirror ayuda a que los demás vean lo que hace.
 
-**En este juego:** Nuestra escena de inicio prepara la cámara, los menús y los sistemas que cargan el recorrido.
+Fuente: mirror
 
-**Pruébalo:** Nombra tres objetos que pondrías en un escenario nuevo.
+### 32. Mensajes
 
-Base conceptual: [Unity: objetos y componentes](https://docs.unity.com/en-us/engine/6000.3/manual/working-with-gameobjects/game-objects).
+Al pulsar salto tu equipo envía una petición. El árbitro comprueba si puedes saltar.
 
-### 20. Objetos preparados
+Fuente: mirror
 
-Un prefab es un objeto preparado para volver a usarlo. ¡Como un molde que puedes copiar!
+### 33. Datos compartidos
 
-**En este juego:** Guardamos al jugador en un prefab para crear los Softwaritos que participan en cada partida.
+Mirror comparte datos que cambian. Así tus amigos ven el color que elegiste para tu robot.
 
-**Pruébalo:** En grupo, compara qué partes tienen en común los personajes.
+Fuente: mirror
 
-Base conceptual: [Unity: prefabs](https://docs.unity.com/en-us/engine/6000.3/manual/working-with-gameobjects/prefabs).
+### 34. Esperar mensajes
 
-### 21. Posición
+Un mensaje tarda un poquito en viajar. Ese pequeño retraso se llama latencia.
 
-La posición dice dónde está algo. En 3D usamos tres números: uno para cada dirección del espacio.
+Fuente: mirror
 
-**En este juego:** Guardamos posiciones para colocar las islas y recordar dónde debes reaparecer.
+### 35. La sala
 
-**Pruébalo:** Muévete a un lado, hacia delante y luego salta hacia arriba.
+Quien crea la sala también puede jugar. Su equipo recibe a los amigos y revisa las reglas.
 
-Base: código y comportamiento comprobado del proyecto.
+Fuente: mirror
 
-### 22. Rotación
+### 36. KCP
 
-La rotación sirve para girar un objeto sin cambiar su forma. ¡Así miras en otra dirección!
+KCP es el camino que usamos para llevar mensajes entre equipos. Trabaja junto con Mirror.
 
-**En este juego:** Giramos al robot cuando cambia de dirección y a las sierras para que den vueltas.
+Fuente: mirror
 
-**Pruébalo:** Da media vuelta y observa qué partes giran contigo.
+### 37. Red local
 
-Base: código y comportamiento comprobado del proyecto.
+Una red local conecta equipos cercanos. Así podemos jugar juntos en la misma escuela.
 
-### 23. Escala
+Fuente: mirror
 
-La escala cambia el tamaño de un objeto. Es como agrandar o reducir una figura de plastilina.
+### 38. Puntos por tiempo
 
-**En este juego:** Ajustamos el tamaño de árboles, nubes y accesorios para que encajen en el mundo del juego.
+El programa mide cuánto tardas. Un tiempo más corto te da más puntos para el campeonato.
 
-**Pruébalo:** Compara el tamaño de una gorra con el de una isla.
+Fuente: project
 
-Base: código y comportamiento comprobado del proyecto.
+### 39. Dos rondas
 
-### 24. Cámara
+Guardamos los puntos del día y sumamos los de la noche. El podio usa ese total.
 
-La cámara es el ojo virtual que muestra el mundo. La nuestra sigue al personaje desde atrás.
+Fuente: project
 
-**En este juego:** Programamos una cámara que se mueve contigo y permite mirar alrededor con el ratón.
+### 40. Números binarios
 
-**Pruébalo:** Gira la vista sin caminar y observa cómo cambia lo que ves.
+Las computadoras representan datos con ceros y unos. Con ellos pueden guardar muchas cosas.
 
-Base: código y comportamiento comprobado del proyecto.
+Fuente: project
 
-### 25. Luces
+### 41. Virus informáticos
 
-Las luces virtuales iluminan las figuras. Nos ayudan a distinguir formas y caminos.
+Un virus informático es un programa que puede dañar archivos y copiarse. Aquí es un enemigo de juego.
 
-**En este juego:** Configuramos luz de día y de noche para que puedas ver al robot y los obstáculos.
+Fuente: project
 
-**Pruébalo:** Compara los colores del mismo objeto en los dos circuitos.
+### 42. Archivos
 
-Base: código y comportamiento comprobado del proyecto.
+Un archivo guarda información. Los dibujos del juego y sus sonidos también viven en archivos.
 
-### 26. Sombras
+Fuente: project
 
-Una sombra da pistas sobre dónde está un objeto y qué tan cerca está del suelo.
+### 43. Recursos
 
-**En este juego:** Unity dibuja sombras del personaje y de las islas para que el mundo tenga más profundidad.
+Un recurso puede ser un sonido o un modelo. Combinamos recursos para construir el juego.
 
-**Pruébalo:** Salta y fíjate en la sombra que queda debajo del personaje.
+Fuente: unity
 
-Base: código y comportamiento comprobado del proyecto.
+### 44. Kenney
 
-### 27. Sonidos
+Usamos algunos dibujos y modelos de Kenney. Sus recursos gratuitos nos ayudaron con el escenario.
 
-Un sonido también da información. El juego usa avisos para acompañar acciones y botones.
+Fuente: project
 
-**En este juego:** Reproducimos efectos al saltar, tocar banderas y usar botones. Ayudan a entender lo que ocurre.
+### 45. Nubes
 
-**Pruébalo:** Escucha qué sonido aparece cuando tocas una bandera.
+Nuestras nubes usan imágenes con zonas transparentes. Por eso ves el cielo entre sus bordes.
 
-Base conceptual: [Unity: audio](https://docs.unity.com/en-us/engine/6000.3/manual/audio/overview).
+Fuente: texture
 
-### 28. Música
+### 46. Transparencia
 
-La música acompaña la aventura. Su volumen puede cambiar sin cambiar el de los efectos.
+Una parte transparente deja ver lo que hay detrás. El número sobre tu robot no necesita una placa.
 
-**En este juego:** Usamos pistas para los menús y los circuitos, con controles separados de volumen.
+Fuente: project
 
-**Pruébalo:** En Ajustes, baja la música y escucha si aún oyes los efectos.
+### 47. Sonidos
 
-Base conceptual: [Unity: audio](https://docs.unity.com/en-us/engine/6000.3/manual/audio/overview).
+El sonido también te avisa lo que pasa. Una bandera tiene su propio aviso al tocarla.
 
-### 29. Interfaz
+Fuente: audio
 
-La interfaz son los botones, textos y dibujos que te ayudan a entender y controlar el juego.
+### 48. Música
 
-**En este juego:** Creamos botones para elegir personaje y etiquetas para mostrar banderas, puesto y tiempo.
+La noche tiene su propia música electrónica. Elegimos otro ritmo para que se sienta diferente.
 
-**Pruébalo:** Encuentra dónde se muestra tu avance sin mirar al personaje.
+Fuente: audio
 
-Base conceptual: [Unity: objetos y componentes](https://docs.unity.com/en-us/engine/6000.3/manual/working-with-gameobjects/game-objects).
+### 49. Bucles musicales
 
-### 30. Imágenes por segundo
+Un bucle vuelve a empezar cuando termina. Así la música puede acompañarte toda la carrera.
 
-El juego dibuja muchas imágenes seguidas. Al verlas rápido, tu cerebro percibe movimiento.
+Fuente: audio
 
-**En este juego:** La computadora vuelve a dibujar el mundo mientras actualiza la cámara, los personajes y las trampas.
+### 50. Volumen
 
-**Pruébalo:** Imagina un cuaderno con un robot que cambia un poquito en cada hoja.
+Puedes bajar la música sin quitar los otros sonidos. Cada grupo tiene su propio control.
 
-Base: código y comportamiento comprobado del proyecto.
+Fuente: audio
 
-### 31. Assets
+### 51. Python
 
-Un asset es un recurso del juego: puede ser un modelo, una imagen, un sonido o una animación.
+Usamos Python para preparar la música. Después guardamos el sonido para reproducirlo en Unity.
 
-**En este juego:** Combinamos recursos propios con modelos de Kenney y texturas de nubes de WickedInsignia.
+Fuente: project
 
-**Pruébalo:** Encuentra un modelo 3D, una imagen y un sonido en este juego.
+### 52. Ritmo
 
-Base: código y comportamiento comprobado del proyecto.
+Un ritmo repite golpes siguiendo un pulso. Con números creamos el pulso de nuestra música.
 
-### 32. Nubes transparentes
+Fuente: audio
 
-Una imagen puede tener partes transparentes. Así ves el cielo entre los bordes de nuestras nubes.
+### 53. Interfaz
 
-**En este juego:** Usamos imágenes descargadas en superficies que miran a la cámara. No son plataformas para caminar.
+La interfaz te cuenta lo que necesitas saber. Ahí ves tu tiempo y las banderas que llevas.
 
-**Pruébalo:** Mira los bordes de una nube y busca las partes que dejan ver el fondo.
+Fuente: unity
 
-Base conceptual: [Unity: texturas y materiales](https://docs.unity.com/en-us/engine/6000.3/manual/materials-and-shaders/textures/textures-getting-started/textures).
+### 54. Guardar elecciones
 
-### 33. Multijugador
+El juego recuerda tus bailes y tu ropa en este equipo. No tienes que elegirlos cada vez.
 
-Mirror nos ayuda a enviar datos entre las computadoras para que los jugadores compartan la carrera.
+Fuente: project
 
-**En este juego:** Compartimos movimientos, colores y gestos para que cada equipo vea a los demás participantes.
+### 55. Baile por código
 
-**Pruébalo:** Con un compañero, saluda con 1 y comprueben si ambos ven el gesto.
+Nuestros bailes se hacen con instrucciones que giran las piezas del robot. No son videos.
 
-Base conceptual: [Mirror: servidor, clientes y sincronización](https://mirror-networking.gitbook.io/docs/manual/general).
+Fuente: animation
 
-### 34. Servidor
+### 56. Movimientos suaves
 
-El servidor es como un árbitro: revisa las reglas y decide qué llegadas son válidas.
+El programa mezcla una pose con la siguiente. Así los brazos no cambian de lugar de golpe.
 
-**En este juego:** El equipo que crea la sala revisa las banderas y los golpes para que todos sigan las mismas reglas.
+Fuente: animation
 
-**Pruébalo:** Explica por qué no sería justo saltarse todas las banderas.
+### 57. Diseño de niveles
 
-Base conceptual: [Mirror: servidor, clientes y sincronización](https://mirror-networking.gitbook.io/docs/manual/general).
+Diseñar un nivel también es dejar descansos y salidas. Una trampa difícil debe poder superarse.
 
-### 35. Viaje de datos
+Fuente: project
 
-Los mensajes tardan un poquito en viajar entre equipos. A ese retraso le llamamos latencia.
+### 58. Probar y corregir
 
-**En este juego:** Para jugar juntos, las computadoras envían datos. La conexión puede cambiar cuánto tardan en llegar.
+Probamos los saltos y los botones para buscar fallos. Tus comentarios ayudan a mejorar el juego.
 
-**Pruébalo:** Piensa en cómo cambia un juego cuando un mensaje llega tarde.
+Fuente: project
 
-Base conceptual: [Mirror: servidor, clientes y sincronización](https://mirror-networking.gitbook.io/docs/manual/general).
+### 59. Git
 
-### 36. Guardar el avance
+Git guarda versiones del proyecto. Nos ayuda a revisar qué cambió y recuperar trabajo anterior.
 
-Una bandera guarda tu avance en esta carrera. Si caes, el programa sabe a qué lugar devolverte.
+Fuente: project
 
-**En este juego:** Recordamos la última bandera válida mientras dura la partida; no es una partida guardada para mañana.
+### 60. GitHub
 
-**Pruébalo:** Toca una bandera y observa dónde reapareces después de caer.
+GitHub nos permite compartir el proyecto. El juego listo para abrir va en una carpeta completa.
 
-Base: código y comportamiento comprobado del proyecto.
+Fuente: project
 
-### 37. Diseño de niveles
+### 61. Licencias
 
-Diseñar un nivel es decidir dónde van los caminos, los descansos y los obstáculos.
+Una licencia cuenta cómo puedes usar un recurso ajeno. Revisamos las de los modelos descargados.
 
-**En este juego:** Separamos plataformas y trampas para que puedas ver el peligro y elegir cuándo avanzar.
+Fuente: project
 
-**Pruébalo:** Busca un lugar seguro desde el que puedas estudiar la siguiente trampa.
+### 62. Compilar
 
-Base: código y comportamiento comprobado del proyecto.
+Compilar prepara el juego para abrirlo fuera del editor. Por eso puedes enviarlo a un amigo.
 
-### 38. Pruebas
+Fuente: unity
 
-Probar un juego ayuda a encontrar errores. Repetimos acciones para revisar si las reglas funcionan.
+### 63. Enemigos digitales
 
-**En este juego:** Comprobamos botones, banderas, golpes y partidas. Después corregimos los problemas que encontramos.
+Estos virus son dibujos con píxeles. No infectan tu computadora ni tocan tus archivos.
 
-**Pruébalo:** Prueba el mismo salto dos veces y compara qué cambió.
+Fuente: project
 
-Base: código y comportamiento comprobado del proyecto.
+### 64. Trampas con aviso
 
-### 39. Licencias
+El color amarillo avisa que los pinchos van a salir. Puedes esperar o buscar el lado libre.
 
-Una licencia explica cómo se puede usar un recurso creado por otra persona. ¡Hay que revisarla!
-
-**En este juego:** Guardamos las licencias y los autores de los modelos y de las nubes que descargamos.
-
-**Pruébalo:** Abre Créditos y descubre quién creó algunos de los recursos.
-
-Base: código y comportamiento comprobado del proyecto.
-
-### 40. Juego terminado
-
-Compilar prepara los programas y recursos para que puedas abrir el juego en tu computadora.
-
-**En este juego:** Creamos una versión para Windows que incluye el programa y los archivos que necesita para funcionar.
-
-**Pruébalo:** Piensa qué pasaría si solo tuvieras el dibujo del robot, pero no sus instrucciones.
-
-Base: código y comportamiento comprobado del proyecto.
-
+Fuente: project

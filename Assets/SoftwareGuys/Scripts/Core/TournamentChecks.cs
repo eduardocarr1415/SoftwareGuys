@@ -59,6 +59,7 @@ namespace SoftwareGuys
                 for(int e=0;e<GameRules.EmoteNames.Length;e++){yield return new WaitForSeconds(.47f);p.CmdEmote(e);yield return new WaitForSeconds(.04f);VerifyTournament(p.emote==e&&p.emoteUntil>NetworkTime.time,"emote animation "+e+" round "+round);
                     if(gallery&&round==0&&(e==5||e==6||e==11)){camera.enabled=false;Camera.main.transform.position=p.transform.position+new Vector3(3,2,4);Camera.main.transform.LookAt(p.transform.position+Vector3.up);yield return new WaitForSeconds(.3f);yield return Capture("Championship_Dance_"+e);camera.enabled=true;}}
                 p.CancelEmote();
+                yield return CheckFairCourse(p,round,gallery);
                 if(round==1)
                 {
                     var cyber=FindObjectsByType<CyberPatrol>(FindObjectsSortMode.None);VerifyTournament(cyber.Length==6,"six cyber patrols");

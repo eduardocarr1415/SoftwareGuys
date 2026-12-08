@@ -501,7 +501,7 @@ MonoBehaviour:
   menuMusic: {fileID: 8300000, guid: d6c59f2d686b2b24b81bf4aa891b7ff7, type: 3}
   lobbyMusic: {fileID: 8300000, guid: a9fcfb3eec915f44b81648f9b067b0b1, type: 3}
   dayMusic: {fileID: 8300000, guid: 31c5eba0733b25d4da43b6796c83ee6f, type: 3}
-  nightMusic: {fileID: 8300000, guid: 7ca757e7695c70d4daef7e68c5aa4bbc, type: 3}
+  nightMusic: {fileID: 8300000, guid: a18659f7c68c6bf4b9464ba11af8e7b6, type: 3}
   effects:
   - {fileID: 8300000, guid: 79455f1f4d2bbfc41aa2f5319e3d2aae, type: 3}
   - {fileID: 8300000, guid: ebefddb6bfb49ce44861d2ae509d2dbe, type: 3}
