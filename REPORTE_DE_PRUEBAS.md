@@ -1,4 +1,13 @@
-﻿## Trampas superables y ambiente informático - 7 de diciembre de 2026
+﻿## Puesto visible por encima de los gorros - 8 de diciembre de 2026
+
+- El número calcula la parte superior de la cabeza y del accesorio visible. Se coloca por encima con margen y se actualiza después de las animaciones y de la cámara.
+- Tamaño visual 0,58 frente al 0,48 de la revisión anterior. Dígitos blanco celeste con emisión suave y un borde azul oscuro fino. Sin placa rectangular y sin sombras.
+- Prueba en ejecución: los doce accesorios se revisaron en los dos mundos. El borde inferior del número queda a más de 0,1 unidades por encima del gorro activo. Se capturaron corona, mago y conejo de día y de noche.
+- Diagnóstico completo individual con cero fallos. Resumen: `Evidence/Tests/rank-headwear-runtime.json`. No se añadió una prueba unitaria para este ajuste visual.
+
+---
+
+## Trampas superables y ambiente informático - 7 de diciembre de 2026
 
 - EditMode: **85/85 aprobadas**. Resultado `Evidence/Tests/fair-course-editmode.xml`.
 - Día: se retiraron los paneles antiguos y se colocaron 44 trampas sobre plataformas concretas. Sus huellas quedan dentro de la base y fuera de las zonas de bandera. Los paneles dejan un paso lateral.

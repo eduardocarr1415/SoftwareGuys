@@ -13,7 +13,7 @@ Cada circuito conserva diez banderas y termina en una **línea de meta**. El cam
 
 Los puntos de cada ronda son `max(1, round(100000 / max(1, segundos)))`; se suman las dos rondas. Gana el mayor total, con desempate por menor tiempo acumulado y después por orden de entrada. El **podio final** aparece cuando todos terminan la noche. No hay límite de carrera ni cierre a los 30 segundos del primero.
 
-Al caer, el personaje **regresa al checkpoint inmediatamente**, limpia el derribo y recupera el control sin esperar la animación de muerte. Un número pequeño de píxeles sin placa de fondo sobre cada cabeza muestra el puesto actual y cambia al adelantar; usa la misma clasificación que el HUD.
+Al caer, el personaje **regresa al checkpoint inmediatamente**, limpia el derribo y recupera el control sin esperar la animación de muerte. Un número pequeño de píxeles sin placa de fondo sobre cada cabeza muestra el puesto actual y cambia al adelantar; usa la misma clasificación que el HUD. Su altura se ajusta al gorro activo. El número blanco celeste tiene un borde azul oscuro fino para verse tanto de día como de noche.
 
 El personaje se redujo un **15 %**, con accesorios y colisión a la misma escala. Hay música original durante las partidas. El día usa CloudCode y la noche usa CyberNight con sintetizadores y un pulso de 96 BPM. BIT muestra 64 explicaciones cortas, durante diez segundos cada una, dentro de la partida; el saludo aparece una vez al comenzar el día. Los textos no usan comas y la lectura continúa entre rondas y partidas. No hay taller ni menú de lecciones.
 

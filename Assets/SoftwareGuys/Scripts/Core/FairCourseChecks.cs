@@ -11,7 +11,20 @@ namespace SoftwareGuys
         {
             var race=NetworkRaceManager.Instance;race.startTime=NetworkTime.time-8;
             var marks=FindObjectsByType<FairTrapPlacement>(FindObjectsSortMode.None);VerifyTournament(marks.Length>=40,"many supported traps round "+round);
-            var badge=p.transform.Find("LivePixelPlace");VerifyTournament(badge!=null&&badge.localScale.x<.5f&&badge.GetComponentsInChildren<Renderer>().All(r=>r.sharedMaterial.name!="Place_Ink"),"small rank without background");
+            var badge=p.transform.Find("LivePixelPlace");VerifyTournament(badge!=null&&badge.localScale.x<.65f&&badge.GetComponentsInChildren<Renderer>().All(r=>r.sharedMaterial.name!="Place_Ink"),"small rank without background");
+            if(gallery)
+            {
+                int originalHat=p.accessory;bool allClear=true;
+                for(int hat=0;hat<GameRules.AccessoryCount;hat++)
+                {
+                    p.accessory=hat;yield return new WaitForSeconds(.12f);
+                    var placement=p.GetComponent<PlayerRankBadge>();float bottom=float.PositiveInfinity;
+                    foreach(var r in badge.GetComponentsInChildren<Renderer>())bottom=Mathf.Min(bottom,r.bounds.min.y);
+                    allClear&=bottom>placement.HeadwearTop+.1f;
+                    if(hat==3||hat==7||hat==8)yield return Capture("Rank_Above_Hat_"+round+"_"+hat);
+                }
+                VerifyTournament(allClear,"rank clears all twelve hats round "+round);p.accessory=originalHat;
+            }
             var camera=Camera.main.GetComponent<PlayerCameraController>();
             var sample=marks.First(m=>round==0?m.platform.name.StartsWith("Parkour_Pad_"):m.name=="Night_Spike_Drum");
             p.StopMotion();p.Teleport(sample.SafePoint+Vector3.back*1.3f,Quaternion.identity);yield return new WaitForSeconds(.3f);int falls=p.falls;
