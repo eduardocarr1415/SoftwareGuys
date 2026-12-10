@@ -19,7 +19,8 @@ namespace SoftwareGuys
         RectTransform root,content,overlay;
         TMP_Text status,roster;
         Button start;
-        TMP_InputField nameInput,ipInput,portInput;
+        TMP_InputField nameInput,roomCodeInput;
+        Button roomConnect;
         bool modal;
         string screen="",page="Inicio";
         Transform previews;
@@ -51,6 +52,7 @@ namespace SoftwareGuys
                 else{page="Inicio";Build();}
             }
             if(status!=null)status.text=SoftwareGuysNetworkManager.ConnectionMessage;
+            if(roomConnect!=null)roomConnect.interactable=!SoftwareGuysNetworkManager.Instance.ConnectionBusy;
             if(page=="Vestidor" && selectedPreview!=null)selectedPreview.transform.Rotate(Vector3.up,Time.deltaTime*PlayerPrefs.GetFloat("previewRotation",15));
             if(race==null)return;
             var players=race.Players;
@@ -64,7 +66,7 @@ namespace SoftwareGuys
         {
             for(int i=root.childCount-1;i>=0;i--){root.GetChild(i).gameObject.SetActive(false);Destroy(root.GetChild(i).gameObject);}
             if(previews!=null)Destroy(previews.gameObject);
-            previews=null;selectedPreview=null;roster=null;status=null;start=null;overlay=null;
+            previews=null;selectedPreview=null;roster=null;status=null;start=null;overlay=null;roomConnect=null;
         }
         void Build()
         {
@@ -140,17 +142,6 @@ namespace SoftwareGuys
             var field=go.GetComponent<TMP_InputField>();field.textViewport=go.GetComponent<RectTransform>();field.textComponent=(TextMeshProUGUI)label;field.characterLimit=limit;field.text=value;return field;
         }
         public void Navigate(string next){page=next;Build();}
-        void IdentityFields(Transform parent)
-        {
-            nameInput=Field(parent,"Tu nombre",PlayerPrefs.GetString("playerName","Jugador"),16);nameInput.onEndEdit.AddListener(value=>PlayerPrefs.SetString("playerName",value));
-            ipInput=Field(parent,"IP",PlayerPrefs.GetString("ip","127.0.0.1"),45);ipInput.onEndEdit.AddListener(value=>PlayerPrefs.SetString("ip",value));
-            portInput=Field(parent,"Puerto",PlayerPrefs.GetString("port","7777"),5);portInput.onEndEdit.AddListener(value=>PlayerPrefs.SetString("port",value));
-        }
-        void Connect(bool host,bool solo)
-        {
-            PlayerPrefs.SetString("playerName",nameInput.text);PlayerPrefs.Save();
-            SoftwareGuysNetworkManager.Instance.Connect(ipInput.text,portInput.text,host,solo);
-        }
         Button FixedAction(Vector2 min,Vector2 max,string text,Action callback,Color? color=null)
         {
             var holder=Box(root,"ActionAnchor",min,max);
@@ -196,24 +187,34 @@ namespace SoftwareGuys
         void Practice()
         {
             if(GameRules.CleanName(PlayerPrefs.GetString("playerName","Jugador")).Length==0)PlayerPrefs.SetString("playerName","Jugador");
-            SoftwareGuysNetworkManager.Instance.Connect("127.0.0.1",PlayerPrefs.GetString("port","7777"),true,true);
+            SoftwareGuysNetworkManager.Instance.Connect("127.0.0.1","7777",true,true);
         }
         void BuildConnection()
         {
             bool host=page=="Crear partida";
-            PageHeader("JUEGA CON TUS COMPAÑEROS",host?"CREA TU SALA":"ÚNETE A LA CARRERA",host?"Día y noche: dos carreras, un solo campeón.":"Pide a quien creó la sala el código de su equipo y su número de sala.");
-            content=Panel(host?"CREAR PARTIDA":"UNIRSE A PARTIDA",new Vector2(.045f,.12f),new Vector2(.355f,.9f));
+            PageHeader("JUNTOS EN EL MISMO WI-FI",host?"CREA TU SALA":"ENTRA CON UN CÓDIGO",host?"Tu amigo solo necesita el código que aparecerá en la sala.":"Pide el código a tu amigo y escríbelo aquí.");
+            content=Panel(host?"CREAR SALA":"UNIRSE A UNA SALA",new Vector2(.045f,.12f),new Vector2(.355f,.9f));
+            content.GetComponent<VerticalLayoutGroup>().spacing=8;
             Label(content,"TU NOMBRE",15,new Color(.65f,.81f,1));
             nameInput=Field(content,"Tu nombre",PlayerPrefs.GetString("playerName","Jugador"),16);
             nameInput.onEndEdit.AddListener(value=>PlayerPrefs.SetString("playerName",value));
-            Label(content,"CÓDIGO DEL EQUIPO",15,new Color(.65f,.81f,1));
-            ipInput=Field(content,"IP",host?"127.0.0.1":PlayerPrefs.GetString("ip","127.0.0.1"),45);
-            Label(content,"NÚMERO DE SALA",15,new Color(.65f,.81f,1));
-            portInput=Field(content,"Puerto",PlayerPrefs.GetString("port","7777"),5);
-            Label(content,host?"Un adulto puede ayudarte a compartir el código de tu equipo.":"Para jugar aquí mismo puedes dejar este código.",16,new Color(.72f,.82f,.94f)).GetComponent<LayoutElement>().preferredHeight=45;
-            Action(content,host?"CREAR SALA":"CONECTARME",()=>{PlayerPrefs.SetString("ip",ipInput.text);PlayerPrefs.SetString("port",portInput.text);Connect(host,false);},gold);
-            Action(content,"VOLVER",()=>Navigate("Inicio"),new Color(.1f,.17f,.3f));
-            status=FixedLabel(new Vector2(.43f,.14f),new Vector2(.95f,.22f),"",19,gold);
+            if(!host)
+            {
+                Label(content,"CÓDIGO DE SALA",15,new Color(.65f,.81f,1));
+                roomCodeInput=Field(content,"Código de sala","",16);roomCodeInput.contentType=TMP_InputField.ContentType.Alphanumeric;roomCodeInput.characterValidation=TMP_InputField.CharacterValidation.None;
+                roomCodeInput.textComponent.enableAutoSizing=true;
+                var example=Label(roomCodeInput.transform,"GUYS-7K4P8R",18,new Color(.68f,.8f,.94f,.65f));Stretch(example.rectTransform);example.fontStyle=FontStyles.Italic;roomCodeInput.placeholder=example;
+                roomCodeInput.onEndEdit.AddListener(value=>{string clean=RoomCode.Normalize(value);if(clean.Length>0)roomCodeInput.text=RoomCode.Display(clean);});
+            }
+            var help=Label(content,host?"Todos en el mismo Wi-Fi.\nTambién sirve el punto de acceso de un celular.\n\nCrea la sala y comparte su código.":"Todos en el mismo Wi-Fi.\nTambién sirve el punto de acceso de un celular.",18,new Color(.82f,.91f,1));help.GetComponent<LayoutElement>().preferredHeight=host?135:90;
+            roomConnect=Action(content,host?"CREAR SALA":"ENTRAR A LA SALA",()=>
+            {
+                PlayerPrefs.SetString("playerName",nameInput.text);PlayerPrefs.Save();
+                if(host)SoftwareGuysNetworkManager.Instance.CreateRoom();else SoftwareGuysNetworkManager.Instance.JoinRoom(roomCodeInput.text);
+            },gold);roomConnect.gameObject.name=host?"Button_CreateRoom":"Button_JoinRoom";
+            if(!host)Action(content,"CANCELAR BÚSQUEDA",()=>SoftwareGuysNetworkManager.Instance.CancelRoomSearch());
+            Action(content,"VOLVER",()=>{SoftwareGuysNetworkManager.Instance.CancelRoomSearch();Navigate("Inicio");},new Color(.1f,.17f,.3f));
+            status=FixedLabel(new Vector2(.43f,.13f),new Vector2(.95f,.23f),"",19,gold);
             CreatePreviews(false);
         }
 
@@ -275,10 +276,13 @@ namespace SoftwareGuys
             start=Action(content,"INICIAR PARTIDA (ENTER)",()=>PlayerNetworkController.Local?.CmdStart(),gold);
             Action(content,"ABANDONAR SALA",()=>SoftwareGuysNetworkManager.Instance.Leave());
             var map=Panel("CAMPEONATO DE DOS RONDAS",new Vector2(.58f,.035f),new Vector2(.965f,.34f));
-            Label(map,"1. Isla Aventura\n2. Fábrica Lunar\n\nMenos tiempo = más puntos.\n¡Se suman las dos carreras!",21);
+            Label(map,"1. Isla Aventura\n2. Fábrica Lunar\n\n¡Los puntos de ambas rondas cuentan!",18).GetComponent<LayoutElement>().preferredHeight=96;
             var mapLabel=FixedLabel(new Vector2(.43f,.74f),new Vector2(.97f,.83f),"",23);
             mapLabel.gameObject.AddComponent<LobbyMapLabel>();
-            FixedLabel(new Vector2(.43f,.665f),new Vector2(.97f,.73f),$"NÚMERO DE SALA: {SoftwareGuysNetworkManager.Instance.GetComponent<kcp2k.KcpTransport>().Port}\nCompetitivo: 2–4 jugadores · Práctica: 1 jugador",17);
+            var room=FixedLabel(new Vector2(.43f,.57f),new Vector2(.97f,.72f),"",40,Color.white);room.gameObject.AddComponent<LocalRoomLabel>();
+            if(SoftwareGuysNetworkManager.Instance.IsRoomSession)
+                FixedAction(new Vector2(.58f,.47f),new Vector2(.83f,.54f),"COPIAR CÓDIGO",()=>{GUIUtility.systemCopyBuffer=SoftwareGuysNetworkManager.Instance.DisplayRoomCode;},cyan);
+
         }
         void BuildHud()
         {

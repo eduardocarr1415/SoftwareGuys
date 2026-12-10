@@ -1,0 +1,22 @@
+﻿SOFTWARE GUYS - JUGAR CON EL WI-FI DEL CELULAR
+
+1. Enciende el punto de acceso del celular.
+2. Conecta todas las computadoras a ese mismo Wi-Fi.
+3. En un equipo abre el juego y elige CREAR PARTIDA.
+4. Escribe tu nombre y pulsa CREAR SALA.
+5. Comparte el código GUYS-XXXXXX que aparece. Puedes copiarlo con el botón.
+6. En los otros equipos elijan UNIRSE A PARTIDA.
+7. Escriban su nombre y el código de sala. Pulsen ENTRAR A LA SALA.
+8. Todos pulsan ¡ESTOY LISTO! y quien creó la sala inicia el campeonato.
+
+Todos deben usar la misma versión del juego y conservar la carpeta completa al extraer el ZIP.
+
+NO ENCUENTRA LA SALA
+Comprueben el código y que todos estén en el mismo Wi-Fi.
+Algunos celulares bloquean la comunicación entre los equipos conectados.
+Si pasa eso prueben otro punto de acceso o el Wi-Fi de la escuela.
+El firewall también puede bloquear el juego.
+
+Esta modalidad funciona en la misma red local. No es un servicio de salas por Internet.
+Mirror sigue sincronizando la carrera. No hay que escribir ni mostrar la IP en el menú.
+Si el anfitrión cierra el juego se cierra la sala.

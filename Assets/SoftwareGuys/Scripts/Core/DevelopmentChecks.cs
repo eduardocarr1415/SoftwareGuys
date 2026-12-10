@@ -22,6 +22,8 @@ namespace SoftwareGuys
                 int[] widths={1280,1600,1920};int width=widths[Mathf.Clamp(PlayerPrefs.GetInt("resolution",1),0,2)];
                 Screen.SetResolution(width,width*9/16,PlayerPrefs.GetInt("fullscreen",1)==1);
             }
+            if(Debug.isDebugBuild&&args.Contains("--sg-room-menu-gallery")){yield return RoomMenuGallery();yield break;}
+            if(Debug.isDebugBuild&&args.Contains("--sg-room-negative")){yield return NegativeRoomChecks();yield break;}
             if(Debug.isDebugBuild && (args.Contains("--sg-tournament")||args.Contains("--sg-check"))){yield return TournamentCheck(args);yield break;}
             if(Debug.isDebugBuild && args.Contains("--sg-hud-gallery")){yield return HudGallery();yield break;}
             if(Debug.isDebugBuild && args.Contains("--sg-party-gallery")){yield return PartyGallery();yield break;}

@@ -22,9 +22,23 @@ El personaje se redujo un **15 %**, con accesorios y colisión a la misma escala
 1. Instala **Unity 6000.3.26f1** desde Unity Hub, con soporte para Windows.
 2. Clona este repositorio y añade su carpeta desde **Add project from disk** en Unity Hub.
 3. Abre `Assets/SoftwareGuys/Scenes/Bootstrap.unity` y pulsa **Play**.
-4. Elige **Practicar**, marca **Preparado** e inicia la carrera. En grupo, un equipo crea sala y los demás se unen usando su dirección y el mismo puerto UDP (7777 por defecto).
+4. Elige **Practicar**, marca **Preparado** e inicia la carrera. En grupo, conecten todos los equipos al mismo Wi-Fi o al punto de acceso de un celular. Un jugador crea sala y comparte el código GUYS-XXXXXX. Los demás eligen Unirse y escriben ese código.
 
 `Bootstrap` es la entrada del juego. Los recorridos usados durante las partidas son los prefabs de `Assets/SoftwareGuys/Generated/Prefabs`; las escenas de vista previa históricas no sustituyen a esta entrada.
+
+## Salas con código en Wi-Fi o punto de acceso del celular
+
+Seguimos usando **Mirror con KCP**. El menú ya no pide IP ni puerto. Al crear una sala se genera un código aleatorio de seis símbolos. El botón **Copiar código** permite compartirlo. Los demás equipos lo buscan automáticamente mediante Network Discovery en la misma red y Mirror valida el código antes de crear al jugador.
+
+1. Conecta todas las computadoras al mismo Wi-Fi o al mismo punto de acceso del celular.
+2. En una computadora elige **Crear partida** y después **Crear sala**.
+3. Comparte el código que aparece en la sala.
+4. En las demás elige **Unirse a partida** y escribe o pega el código.
+5. Todos pulsan **¡Estoy listo!** y el anfitrión inicia.
+
+No se necesita cuenta de relay para esta modalidad local. El tráfico sigue usando direcciones de la red que el juego resuelve internamente. El código no es una forma de conectarse desde casas distintas. Para eso hace falta integrar un relay o servidor accesible por Internet.
+
+Si no se encuentra la sala hay que revisar el código y la red. Algunos celulares aíslan a sus clientes y algunos firewalls bloquean el tráfico. El juego explica el fallo y permite cancelar la búsqueda. Las pruebas automatizadas usan procesos separados en una computadora; todavía hay que validar el punto de acceso físico que se usará en la escuela.
 
 ## Emotes e informe
 

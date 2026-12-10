@@ -1,4 +1,18 @@
-﻿## Puesto visible por encima de los gorros - 8 de diciembre de 2026
+﻿## Salas por código en la red del celular - 9 de diciembre de 2026
+
+- EditMode: **100/100 aprobadas**. Resultado `Evidence/Tests/lan-rooms-editmode.xml`. Se añadieron pruebas de formato de códigos, generación aleatoria, máscara de subred, compatibilidad de versión, estado de sala y serialización con Mirror.
+- Menús: Crear sala pide solo el nombre. Unirse pide nombre y código. Se quitaron los campos de IP y puerto. La sala muestra el código y permite copiarlo.
+- Conexión real: dos procesos se unieron desde el menú mediante búsqueda local y código. Mirror autenticó al jugador y completó las dos rondas con puntuaciones y puestos sincronizados.
+- Negativos: búsqueda cancelada, código inexistente con timeout y conexión directa sin código rechazada antes de crear un jugador. Se comprobaron los mensajes de estado.
+- La búsqueda usa Network Discovery de Mirror. Envía consultas al broadcast general, a los broadcasts de las interfaces activas y a loopback para las pruebas en el mismo equipo. Las respuestas solo se aceptan si coinciden el código y el protocolo.
+- Un autenticador de Mirror valida código y versión en el servidor. El código es una invitación local y no sustituye un relay de Internet ni oculta las direcciones dentro del tráfico de red.
+- Se verificaron los menús en capturas reales. Guía de uso incluida en la raíz del ejecutable y dentro del ZIP.
+- Límites: las instancias de prueba corrieron en una sola PC. Falta la sesión física en el punto de acceso del celular. Algunos puntos de acceso aíslan a los clientes y algunos firewalls impiden el tráfico.
+- Resumen sin direcciones de red: `Evidence/Tests/lan-rooms-runtime.json`. Capturas `Rooms_Create.png`, `Rooms_Join.png` y `Rooms_Host_Code.png`.
+
+---
+
+## Puesto visible por encima de los gorros - 8 de diciembre de 2026
 
 - El número calcula la parte superior de la cabeza y del accesorio visible. Se coloca por encima con margen y se actualiza después de las animaciones y de la cámara.
 - Tamaño visual 0,58 frente al 0,48 de la revisión anterior. Dígitos blanco celeste con emisión suave y un borde azul oscuro fino. Sin placa rectangular y sin sombras.

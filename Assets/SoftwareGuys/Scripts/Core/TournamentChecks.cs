@@ -21,7 +21,8 @@ namespace SoftwareGuys
                 VerifyTournament(FindObjectsByType<Button>(FindObjectsSortMode.None).Count()>=18,"emote menu has twelve choices and five slots");
                 yield return Capture("Championship_Emote_Menu");GameUI.Instance.Navigate("Inicio");
             }
-            SoftwareGuysNetworkManager.Instance.Connect("127.0.0.1",Arg("--port","7795"),host,count==1);
+            if(args.Contains("--rooms"))yield return ConnectRoomFromMenu(host,gallery);
+            else SoftwareGuysNetworkManager.Instance.Connect("127.0.0.1",Arg("--port","7795"),host,count==1);
             float limit=Time.realtimeSinceStartup+45;
             while(PlayerNetworkController.Local==null&&Time.realtimeSinceStartup<limit)yield return null;
             if(PlayerNetworkController.Local==null){VerifyTournament(false,"connected");Application.Quit(2);yield break;}
